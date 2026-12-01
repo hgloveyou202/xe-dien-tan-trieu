@@ -36,7 +36,7 @@
   ],
   "features": [
     {
-      "icon": "battery",
+      "icon": "bolt",
       "title": "Động cơ 1500W",
       "text": "Với công suất 1500W, Takashi Pro sở hữu động cơ mạnh nhất trong phân khúc xe điện phổ thông hiện nay."
     },

@@ -32,9 +32,7 @@
   document.querySelector(".sr-title").textContent = S.title;
   document.querySelector(".sr-intro").textContent = S.intro;
 
-  const models = S.models.map((slug) => [slug, window.XE?.[slug]]).filter(([, d]) => d);
-  const grid = document.getElementById("grid");
-  grid.innerHTML = models.map(([slug, d], i) => {
+  const tile = ([slug, d], i) => {
     const img = d.cover || d.hero || d.colors?.[0]?.image || PLACEHOLDER;
     const colors = d.colors || [];
     return `
@@ -55,7 +53,19 @@
           </span>
         </a>
       </li>`;
-  }).join("");
+  };
+
+  // Mỗi khu (xe máy điện, xe đạp điện, ...) là một lưới riêng; khu chưa có xe thì ẩn
+  const groups = (S.groups || [{ title: "", models: S.models }])
+    .map((g) => ({ ...g, items: g.models.map((slug) => [slug, window.XE?.[slug]]).filter(([, d]) => d) }))
+    .filter((g) => g.items.length);
+  let n = 0;
+  const grid = document.getElementById("groups");
+  grid.innerHTML = groups.map((g, gi) => `
+    <section class="sr-group" aria-labelledby="g${gi}">
+      ${g.title ? `<h2 class="sr-group-title" id="g${gi}">${esc(g.title)} <small>${g.items.length} mẫu</small></h2>` : ""}
+      <ul class="sr-grid">${g.items.map((m) => tile(m, n++)).join("")}</ul>
+    </section>`).join("");
 
   // Chân trang: hotline và chỉ đường
   const foot = document.getElementById("foot");

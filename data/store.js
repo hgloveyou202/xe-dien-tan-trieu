@@ -1,6 +1,6 @@
 /*
   THÔNG TIN CỬA HÀNG + DANH SÁCH XE
-  - models: thứ tự xe trên trang chọn xe. Mỗi tên ứng với một file data/xe/<tên>.js
+  - groups: các khu và thứ tự xe trên trang chọn xe. Mỗi tên xe ứng với một file data/xe/<tên>.js
   - contact: dùng chung cho mọi xe (xe nào có contact riêng thì ghi đè)
 */
 window.STORE = {
@@ -19,12 +19,12 @@ window.STORE = {
     addressNote: "Cổng sau Cty Cheng Shin",
     map: "https://maps.app.goo.gl/qDAG4WuJ8EoFNWG99",
   },
-  models: [
-    "takashi-mono-pro",
-    "takashi-vibera",
-    "takashi-s8",
-    "takashi-pro",
-    "takashi-money",
-    "takashi-sora",
+  // Các khu trên trang chọn xe, theo thứ tự. Khu chưa có xe sẽ tự ẩn.
+  groups: [
+    { title: "Xe máy điện", models: ["takashi-pro", "takashi-crownd", "takashi-vibera"] },
+    { title: "Xe đạp điện", models: ["takashi-mono-pro", "takashi-mono-plus", "takashi-s8", "takashi-money", "takashi-sora"] },
+    { title: "Xe máy 50cc", models: [] },
   ],
 };
+// Danh sách phẳng mọi xe (brochure dùng để kiểm tra tên xe hợp lệ)
+window.STORE.models = window.STORE.groups.flatMap((g) => g.models);

@@ -34,7 +34,7 @@
   ],
   "features": [
     {
-      "icon": "bolt",
+      "icon": "gauge",
       "title": "Tốc độ 48 km/h",
       "text": "Takashi Vibera đạt vận tốc tối đa 48 km/h nhờ động cơ điện 1500W mạnh mẽ – vượt trội so với hầu hết xe điện cùng phân khúc."
     },

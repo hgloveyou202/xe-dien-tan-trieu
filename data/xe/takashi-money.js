@@ -26,7 +26,7 @@
   ],
   "features": [
     {
-      "icon": "drop",
+      "icon": "bolt",
       "title": "Động cơ mạnh mẽ",
       "text": "Takashi Money sở hữu động cơ định danh 600W nhưng đạt công suất tối đa 1600W, kết hợp IC 12 ống, giúp xe tăng tốc nhanh, leo dốc dễ và di chuyển êm ái kể cả khi chở nặng."
     },
@@ -41,12 +41,12 @@
       "text": "Từng chi tiết được trau chuốt: thân xe thời trang, đường nét mạnh mẽ, kết hợp vành đúc nguyên khối 10 inch độc quyền tạo điểm nhấn sang trọng và bền chắc."
     },
     {
-      "icon": "bolt",
+      "icon": "screen",
       "title": "Công nghệ thông minh",
       "text": "Đồng hồ Bluetooth kết nối App giúp người dùng theo dõi thông tin xe, báo lỗi, định vị, và thậm chí thông báo bằng giọng nói – trải nghiệm hiện đại và tiện ích."
     },
     {
-      "icon": "bolt",
+      "icon": "wind",
       "title": "Vật liệu cao cấp",
       "text": "Xe sử dụng nhựa ABS nguyên chất chưa qua tái chế, có độ cứng và dẻo cao, chống va đập tốt, giúp thân xe nhẹ mà vẫn chắc chắn."
     },
