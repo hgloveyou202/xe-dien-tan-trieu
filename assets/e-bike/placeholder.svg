@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-label="Ảnh xe giữ chỗ">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8E959E"/><stop offset="1" stop-color="#4A5058"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="#3A3F46" stroke-width="16" stroke-linecap="round">
+    <path d="M190 110 140 350"/>
+    <path d="M150 92h80"/>
+  </g>
+  <path fill="url(#b)" d="M176 128c20-6 40-4 52 6l40 186h-74z"/>
+  <path fill="url(#b)" d="M236 304h96v20h-96z"/>
+  <path fill="url(#b)" d="M300 324c-4-52 20-108 80-118l130-8c48 4 70 40 66 82-2 30-18 44-40 44z"/>
+  <path fill="#2E3238" d="M350 186c40-16 130-18 180-2l-6 18H356z"/>
+  <circle cx="186" cy="134" r="16" fill="#C9D2DC"/>
+  <g fill="#23262B"><circle cx="140" cy="350" r="64"/><circle cx="500" cy="350" r="64"/></g>
+  <g fill="#9AA1AA"><circle cx="140" cy="350" r="38"/><circle cx="500" cy="350" r="38"/></g>
+  <g fill="#5A6069"><circle cx="140" cy="350" r="12"/><circle cx="500" cy="350" r="12"/></g>
+</svg>

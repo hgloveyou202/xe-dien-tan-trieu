@@ -1,0 +1,150 @@
+// Takashi Sora. Tạo từ data/raw/takashi-sora.json bằng tools/tao-du-lieu.py, có thể sửa tay.
+(window.XE ||= {})["takashi-sora"] = {
+  "brand": "Takashi",
+  "model": "Sora",
+  "price": "Giá: liên hệ cửa hàng",
+  "summary": "Động cơ 600W, tối đa 37 km/h, đi được 74 km mỗi lần sạc.",
+  "tagline": "Động cơ 600W, tối đa 37 km/h, đi được 74 km mỗi lần sạc.",
+  "source": "https://dvmotor.com.vn/san-pham/takashi-sora/",
+  "hero": "assets/e-bike/takashi-sora/takashi-sora-xam-mo.png",
+  "design": {
+    "title": "Chọn cá tính – đậm phong cách",
+    "text": "Phần đầu xe bo tròn mềm mại kết hợp với đèn LED hiện đại tạo cảm giác tinh tế và dễ thương – đặc biệt phù hợp với học sinh nữ và Gen Z. Với động cơ điện 600W, Sora đạt vận tốc tối đa 37 km/h và hành trình lên đến 74km trong điều kiện lý tưởng."
+  },
+  "gallery": [
+    {
+      "src": "assets/e-bike/takashi-sora/takashi-sora-xam-mo.png",
+      "label": "Ngang thân, Xám mờ"
+    },
+    {
+      "src": "assets/e-bike/takashi-sora/takashi-sora-nau-titan.png",
+      "label": "Ngang thân, Nâu titan"
+    }
+  ],
+  "features": [
+    {
+      "icon": "card",
+      "title": "Mở khóa thẻ NFC",
+      "text": "Takashi Sora tích hợp công nghệ mở khóa thẻ NFC và IC không dây – chỉ cần chạm thẻ là xe khởi động ngay, không cần chìa khóa truyền thống."
+    },
+    {
+      "icon": "battery",
+      "title": "Hành trình 74km",
+      "text": "Được trang bị bộ ắc quy 48V/23A chất lượng cao, Takashi Sora có thể di chuyển tối đa 74km trong điều kiện lý tưởng sau mỗi lần sạc đầy."
+    },
+    {
+      "icon": "shield",
+      "title": "Phanh đĩa trước",
+      "text": "Hệ thống phanh đĩa trước giúp Takashi Sora giảm tốc nhanh và ổn định trong mọi tình huống giao thông."
+    },
+    {
+      "icon": "box",
+      "title": "Cốp xe thông minh",
+      "text": "Takashi Sora sở hữu ngăn cốp được thiết kế tối ưu cho nhu cầu của học sinh và sinh viên."
+    }
+  ],
+  "highlights": [
+    {
+      "value": 600.0,
+      "decimals": 0,
+      "unit": "W",
+      "label": "Công suất động cơ"
+    },
+    {
+      "value": 37.0,
+      "decimals": 0,
+      "unit": "km/h",
+      "label": "Vận tốc tối đa"
+    },
+    {
+      "value": 74.0,
+      "decimals": 0,
+      "unit": "km",
+      "label": "Quãng đường mỗi lần sạc đầy"
+    },
+    {
+      "value": 160.0,
+      "decimals": 0,
+      "unit": "kg",
+      "label": "Tải trọng tối đa"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Động cơ và vận hành",
+      "rows": [
+        [
+          "Công suất động cơ",
+          "600W"
+        ],
+        [
+          "Vận tốc tối đa",
+          "37 km/h"
+        ],
+        [
+          "Quãng đường tối đa",
+          "74 km (điều kiện lý tưởng)"
+        ],
+        [
+          "Dung tích ắc quy",
+          "48V/23A"
+        ]
+      ]
+    },
+    {
+      "group": "Kích thước và khối lượng",
+      "rows": [
+        [
+          "Trọng lượng xe",
+          "82 kg"
+        ],
+        [
+          "Tải trọng",
+          "160 kg"
+        ],
+        [
+          "Kích thước (D×R×C)",
+          "1640 × 710 × 1050 mm"
+        ],
+        [
+          "Chiều cao yên",
+          "735 mm"
+        ]
+      ]
+    },
+    {
+      "group": "Trang bị",
+      "rows": [
+        [
+          "Phanh trước",
+          "Đĩa"
+        ],
+        [
+          "IC",
+          "Không dây"
+        ],
+        [
+          "Thẻ NFC",
+          "Có"
+        ],
+        [
+          "Đèn chiếu sáng",
+          "LED"
+        ]
+      ]
+    }
+  ],
+  "documents": [],
+  "colors": [
+    {
+      "name": "Xám mờ",
+      "hex": "#5a5c64",
+      "image": "assets/e-bike/takashi-sora/takashi-sora-xam-mo.png"
+    },
+    {
+      "name": "Nâu titan",
+      "hex": "#b6a294",
+      "image": "assets/e-bike/takashi-sora/takashi-sora-nau-titan.png"
+    }
+  ]
+};

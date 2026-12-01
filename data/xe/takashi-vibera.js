@@ -1,0 +1,158 @@
+// Takashi Vibera. Tạo từ data/raw/takashi-vibera.json bằng tools/tao-du-lieu.py, có thể sửa tay.
+(window.XE ||= {})["takashi-vibera"] = {
+  "brand": "Takashi",
+  "model": "Vibera",
+  "price": "Giá: liên hệ cửa hàng",
+  "summary": "Động cơ 1500W, tối đa 48 km/h, đi được 78 km mỗi lần sạc.",
+  "tagline": "Động cơ 1500W, tối đa 48 km/h, đi được 78 km mỗi lần sạc.",
+  "source": "https://dvmotor.com.vn/san-pham/takashi-vibera/",
+  "hero": "assets/e-bike/takashi-vibera/tach-nen/takashi-vibera-gallery-2.png",
+  "design": {
+    "title": "Tâm điểm xu hướng – bật mở cá tính",
+    "text": "Takashi Vibera là mẫu xe điện mang phong cách thanh lịch và hiện đại, được thiết kế dành cho người trẻ năng động muốn có một chiếc xe vừa đẹp, vừa hiệu quả trong cuộc sống đô thị."
+  },
+  "gallery": [
+    {
+      "src": "assets/e-bike/takashi-vibera/tach-nen/takashi-vibera-gallery-2.png",
+      "label": "Đen mờ"
+    },
+    {
+      "src": "assets/e-bike/takashi-vibera/tach-nen/takashi-vibera-gallery-3.png",
+      "label": "Xám mờ đen"
+    },
+    {
+      "src": "assets/e-bike/takashi-vibera/tach-nen/takashi-vibera-gallery-4.png",
+      "label": "Bạc"
+    }
+  ],
+  "features": [
+    {
+      "icon": "bolt",
+      "title": "Tốc độ 48 km/h",
+      "text": "Takashi Vibera đạt vận tốc tối đa 48 km/h nhờ động cơ điện 1500W mạnh mẽ – vượt trội so với hầu hết xe điện cùng phân khúc."
+    },
+    {
+      "icon": "shield",
+      "title": "Phanh đĩa trước và sau",
+      "text": "Hệ thống phanh đĩa kép (cả trước lẫn sau) của Takashi Vibera đảm bảo lực phanh mạnh, phân bố đồng đều và phản hồi nhanh trong mọi tình huống."
+    },
+    {
+      "icon": "card",
+      "title": "Thẻ NFC",
+      "text": "Tính năng mở khóa thẻ NFC trên Takashi Vibera mang đến trải nghiệm sử dụng hiện đại và tiện lợi."
+    },
+    {
+      "icon": "box",
+      "title": "Cốp thông minh",
+      "text": "Takashi Vibera được tích hợp cốp xe dung tích hợp lý, phù hợp với nhu cầu của người đi làm và sinh viên năng động."
+    }
+  ],
+  "highlights": [
+    {
+      "value": 1500.0,
+      "decimals": 0,
+      "unit": "W",
+      "label": "Công suất động cơ"
+    },
+    {
+      "value": 48.0,
+      "decimals": 0,
+      "unit": "km/h",
+      "label": "Vận tốc tối đa"
+    },
+    {
+      "value": 78.0,
+      "decimals": 0,
+      "unit": "km",
+      "label": "Quãng đường mỗi lần sạc đầy"
+    },
+    {
+      "value": 247.0,
+      "decimals": 0,
+      "unit": "kg",
+      "label": "Tải trọng tối đa"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Động cơ và vận hành",
+      "rows": [
+        [
+          "Công suất động cơ",
+          "1500W"
+        ],
+        [
+          "Vận tốc tối đa",
+          "48 km/h"
+        ],
+        [
+          "Quãng đường tối đa",
+          "78 km (điều kiện lý tưởng)"
+        ],
+        [
+          "Dung tích ắc quy",
+          "48V/23A"
+        ]
+      ]
+    },
+    {
+      "group": "Kích thước và khối lượng",
+      "rows": [
+        [
+          "Trọng lượng xe",
+          "117 kg"
+        ],
+        [
+          "Tải trọng",
+          "247 kg"
+        ],
+        [
+          "Kích thước (D×R×C)",
+          "1910 × 680 × 1120 mm"
+        ],
+        [
+          "Chiều cao yên",
+          "800 mm"
+        ]
+      ]
+    },
+    {
+      "group": "Trang bị",
+      "rows": [
+        [
+          "Phanh trước",
+          "Đĩa"
+        ],
+        [
+          "Phanh sau",
+          "Đĩa"
+        ],
+        [
+          "IC",
+          "Không dây"
+        ],
+        [
+          "Thẻ NFC",
+          "Có"
+        ],
+        [
+          "Đèn chiếu sáng",
+          "LED"
+        ]
+      ]
+    }
+  ],
+  "documents": [],
+  "colors": [
+    {
+      "name": "Đen mờ",
+      "hex": "#2D3038",
+      "image": "assets/e-bike/takashi-vibera/tach-nen/takashi-vibera-gallery-2.png"
+    },
+    {
+      "name": "Xám mờ đen",
+      "hex": "#6C707C",
+      "image": "assets/e-bike/takashi-vibera/tach-nen/takashi-vibera-gallery-3.png"
+    }
+  ]
+};

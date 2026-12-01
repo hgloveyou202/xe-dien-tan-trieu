@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chọn mẫu xe</title>
+  <meta name="description" content="Danh sách xe máy điện và xe đạp điện, chọn một mẫu để xem brochure.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="showroom">
+  <header class="sr-head">
+    <span class="store-name"></span>
+  </header>
+  <main class="sr-main">
+    <h1 class="sr-title"></h1>
+    <p class="lead sr-intro"></p>
+    <ul class="sr-grid" id="grid"></ul>
+  </main>
+
+  <script src="data/store.js"></script>
+  <script src="js/load.js"></script>
+  <script>
+    loadScripts(STORE.models.map((m) => "data/xe/" + m + ".js").concat("js/showroom.js"));
+  </script>
+</body>
+</html>

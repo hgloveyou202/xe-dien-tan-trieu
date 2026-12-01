@@ -1,0 +1,129 @@
+// Takashi S8. Tạo từ data/raw/takashi-s8.json bằng tools/tao-du-lieu.py, có thể sửa tay.
+(window.XE ||= {})["takashi-s8"] = {
+  "brand": "Takashi",
+  "model": "S8",
+  "price": "Giá: liên hệ cửa hàng",
+  "summary": "Xe máy điện hai chế độ chạy Eco và Sport, đèn LED, chống nước IP67.",
+  "tagline": "Xe máy điện hai chế độ chạy Eco và Sport, đèn LED, chống nước IP67.",
+  "source": "https://dvmotor.com.vn/san-pham/takashi-s8/",
+  "hero": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-mac-dinh.png",
+  "design": {
+    "title": "Dẫn bước tự do",
+    "text": "Xe điện Takashi S8 – biểu tượng của sự đổi mới trong thiết kế xe điện hiện đại. Với kiểu dáng góc cạnh đầy cá tính, Takashi S8 của Thương hiệu Xe máy DVMotor không chỉ tạo ấn tượng mạnh mẽ ngay từ cái nhìn đầu tiên mà còn phản ánh phong cách sống năng động của người lái."
+  },
+  "gallery": [
+    {
+      "src": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-mac-dinh.png",
+      "label": "3/4 trước"
+    },
+    {
+      "src": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-gallery-6.png",
+      "label": "Chính diện"
+    },
+    {
+      "src": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-gallery-8.png",
+      "label": "Phía sau"
+    }
+  ],
+  "features": [
+    {
+      "icon": "wind",
+      "title": "Mặt nạ thiết kế cá tính",
+      "text": "Phần mặt nạ của Takashi S8 được thiết kế với phong cách cá tính, mang lại vẻ mạnh mẽ và hiện đại cho chiếc xe."
+    },
+    {
+      "icon": "gauge",
+      "title": "Chế độ chạy linh hoạt",
+      "text": "Takashi S8 cung cấp hai chế độ lái: Eco, Sport giúp người sử dụng dễ dàng lựa chọn tùy theo nhu cầu và tình trạng giao thông."
+    },
+    {
+      "icon": "light",
+      "title": "Đèn LED mạnh mẽ",
+      "text": "Hệ thống đèn LED của Takashi S8 không chỉ tạo ra ánh sáng rõ ràng và mạnh mẽ, mà còn đảm bảo an toàn khi di chuyển vào ban đêm hoặc trong điều kiện thiếu sáng."
+    },
+    {
+      "icon": "drop",
+      "title": "Chống nước IP67",
+      "text": "Takashi S8 được thiết kế với khả năng chống nước đạt tiêu chuẩn IP67, giúp xe hoạt động tốt trong điều kiện trời mưa hoặc đường ướt mà không ảnh hưởng đến hiệu suất."
+    }
+  ],
+  "highlights": [
+    {
+      "value": 36.07,
+      "decimals": 2,
+      "unit": "Wh/km",
+      "label": "Mức tiêu thụ điện công bố"
+    },
+    {
+      "value": 76.0,
+      "decimals": 0,
+      "unit": "kg",
+      "label": "Khối lượng bản thân"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Động cơ và vận hành",
+      "rows": [
+        [
+          "Mức tiêu thụ điện năng công bố",
+          "36,07 Wh/km"
+        ]
+      ]
+    },
+    {
+      "group": "Kích thước và khối lượng",
+      "rows": [
+        [
+          "Khối lượng bản thân",
+          "76 kg"
+        ],
+        [
+          "Khối lượng toàn bộ theo thiết kế",
+          "151 kg"
+        ]
+      ]
+    },
+    {
+      "group": "Thông tin đăng kiểm",
+      "rows": [
+        [
+          "Model code",
+          "S8"
+        ],
+        [
+          "Số GCN kiểu loại",
+          "10032/VAQ06-01/25-00"
+        ]
+      ]
+    }
+  ],
+  "documents": [],
+  "colors": [
+    {
+      "name": "Xanh đen",
+      "hex": "#1F2630",
+      "image": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-mac-dinh.png"
+    },
+    {
+      "name": "Đỏ",
+      "hex": "#B3262B",
+      "image": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-gallery-1.png"
+    },
+    {
+      "name": "Xanh rêu",
+      "hex": "#5E6B4A",
+      "image": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-gallery-2.png"
+    },
+    {
+      "name": "Đen",
+      "hex": "#1E1F22",
+      "image": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-gallery-3.png"
+    },
+    {
+      "name": "Xanh dương đậm",
+      "hex": "#22355E",
+      "image": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-gallery-4.png"
+    }
+  ]
+};

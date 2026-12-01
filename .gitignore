@@ -1,0 +1,10 @@
+# Hệ điều hành / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+__pycache__/
+
+# Chỉ dùng trên máy, không đưa lên Pages
+tools/
+data/raw/
