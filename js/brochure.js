@@ -39,6 +39,12 @@
     `<figure class="car ${cls}${framed(src) ? " framed" : ""}" data-car><img src="${esc(src || PLACEHOLDER)}" alt="${esc(alt)}" decoding="async"${vt ? ` style="view-transition-name:${vt}"` : ""}></figure>`;
   const carName = `${D.brand} ${D.model}`;
   const contactBlock = (c) => window.renderContact(c, esc);
+  // Giá bán: một hoặc nhiều lựa chọn (vd. ắc quy hoặc pin lithium)
+  const priceBlock = () => D.prices?.length
+    ? `<div class="prices" data-rise>${D.prices.map((p) => `
+        <div class="price-opt"><b>${esc(p.value)}</b>${p.note ? `<span>${esc(p.note)}</span>` : ""}</div>`).join("")}
+      </div>`
+    : `<div class="prices" data-rise><div class="price-opt"><b>Giá liên hệ</b><span>Gọi cửa hàng để biết giá mới nhất</span></div></div>`;
 
   /* ---------- Pages ---------- */
   const PAGES = [
@@ -47,7 +53,10 @@
         <h1 class="cover-name" data-rise><small>${esc([D.brand, D.year].filter(Boolean).join(" "))}</small><span class="fit">${esc(D.model)}</span></h1>
         ${car(D.hero, carName, "", "xe-" + SLUG)}
         <div class="cover-foot">
-          <p class="lead" data-rise>${esc(D.tagline)}</p>
+          <div class="cover-info">
+            <p class="lead" data-rise>${esc(D.tagline)}</p>
+            ${priceBlock()}
+          </div>
           <div class="actions" data-rise>
             <button class="btn" type="button" data-go="thong-so">Xem thông số</button>
             <button class="btn ghost" type="button" data-go="lien-he">Hỏi giá và lịch chạy thử</button>
@@ -132,7 +141,7 @@
         <div>
           <h2 class="page-title" data-rise>${esc(D.contact.title)}</h2>
           <p class="lead" data-rise>${esc(D.contact.text)}</p>
-          ${D.price ? `<p class="price" data-rise>${esc(D.price)}</p>` : ""}
+          ${priceBlock()}
           ${contactBlock(D.contact)}
         </div>
         ${car(D.hero, carName)}

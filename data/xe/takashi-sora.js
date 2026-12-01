@@ -2,7 +2,13 @@
 (window.XE ||= {})["takashi-sora"] = {
   "brand": "Takashi",
   "model": "Sora",
-  "price": "Giá: liên hệ cửa hàng",
+  "prices": [
+    {
+      "value": "16.500.000 VND",
+      "note": "Bao gồm 5 bình 12V 20Ah"
+    }
+  ],
+  "price": "",
   "summary": "Động cơ 600W, vận hành 37 km/h, đi được 74 km mỗi lần sạc.",
   "tagline": "Động cơ 600W, vận hành 37 km/h, đi được 74 km mỗi lần sạc.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-sora/",

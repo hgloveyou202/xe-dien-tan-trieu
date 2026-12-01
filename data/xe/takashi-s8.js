@@ -2,6 +2,7 @@
 (window.XE ||= {})["takashi-s8"] = {
   "brand": "Takashi",
   "model": "S8",
+  "prices": [],
   "price": "Giá: liên hệ cửa hàng",
   "summary": "Xe máy điện hai chế độ chạy Eco và Sport, đèn LED, chống nước IP67.",
   "tagline": "Xe máy điện hai chế độ chạy Eco và Sport, đèn LED, chống nước IP67.",

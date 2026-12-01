@@ -2,7 +2,13 @@
 (window.XE ||= {})["takashi-mono-pro"] = {
   "brand": "Takashi",
   "model": "Mono Pro",
-  "price": "Giá: liên hệ cửa hàng",
+  "prices": [
+    {
+      "value": "15.500.000 VND",
+      "note": "Bao gồm 5 bình 12V 20Ah"
+    }
+  ],
+  "price": "",
   "summary": "Động cơ 600W, vận hành 38 km/h, đi được 67 km mỗi lần sạc.",
   "tagline": "Động cơ 600W, vận hành 38 km/h, đi được 67 km mỗi lần sạc.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-mono-pro/",

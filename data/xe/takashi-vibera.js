@@ -2,7 +2,13 @@
 (window.XE ||= {})["takashi-vibera"] = {
   "brand": "Takashi",
   "model": "Vibera",
-  "price": "Giá: liên hệ cửa hàng",
+  "prices": [
+    {
+      "value": "23.500.000 VND",
+      "note": "Bao gồm 5 bình 12V 20Ah"
+    }
+  ],
+  "price": "",
   "summary": "Động cơ 1500W, vận hành 48 km/h, đi được 78 km mỗi lần sạc.",
   "tagline": "Động cơ 1500W, vận hành 48 km/h, đi được 78 km mỗi lần sạc.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-vibera/",

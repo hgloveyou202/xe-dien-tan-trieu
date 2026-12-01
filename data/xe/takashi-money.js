@@ -2,7 +2,13 @@
 (window.XE ||= {})["takashi-money"] = {
   "brand": "Takashi",
   "model": "Money",
-  "price": "Giá: liên hệ cửa hàng",
+  "prices": [
+    {
+      "value": "14.000.000 VND",
+      "note": "Bao gồm 5 bình 12V 20Ah"
+    }
+  ],
+  "price": "",
   "summary": "Xe máy điện có đăng kiểm, lắp được tới 5 bình ắc quy.",
   "tagline": "Xe máy điện có đăng kiểm, lắp được tới 5 bình ắc quy.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-money/",
