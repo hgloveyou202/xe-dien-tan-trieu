@@ -28,7 +28,8 @@
     {
       "icon": "light",
       "title": "Đèn LED thiết kế trẻ trung",
-      "text": "Takashi Mono Plus được trang bị đèn pha LED nhập khẩu mẫu mới , ánh sáng trắng mạnh, giúp người lái dễ dàng quan sát trong mọi điều kiện."
+      "text": "Takashi Mono Plus được trang bị đèn pha LED nhập khẩu mẫu mới , ánh sáng trắng mạnh, giúp người lái dễ dàng quan sát trong mọi điều kiện.",
+      "image": "assets/e-bike/takashi-mono-plus/tinh-nang/web/takashi-mono-plus-tn-5.webp"
     },
     {
       "icon": "wind",
@@ -38,22 +39,26 @@
     {
       "icon": "wind",
       "title": "Thiết kế đuôi xe độc đáo",
-      "text": "Thiết kế đuôi xe thể thao kèm khe gió độc đáo – mang lại phong cách phóng khoáng, dễ dàng nhận diện giữa đám đông. ."
+      "text": "Thiết kế đuôi xe thể thao kèm khe gió độc đáo – mang lại phong cách phóng khoáng, dễ dàng nhận diện giữa đám đông. .",
+      "image": "assets/e-bike/takashi-mono-plus/tinh-nang/web/takashi-mono-plus-tn-4.webp"
     },
     {
       "icon": "wheel",
       "title": "Lốp nhập khẩu cao cấp",
-      "text": "Xe sử dụng lốp không săm 300-10 – loại lốp cao cấp tốt nhất cho xe điện hiện nay. Bề mặt lốp bám đường tốt, chống trượt, ít mài mòn và đi được quãng đường xa hơn."
+      "text": "Xe sử dụng lốp không săm 300-10 – loại lốp cao cấp tốt nhất cho xe điện hiện nay. Bề mặt lốp bám đường tốt, chống trượt, ít mài mòn và đi được quãng đường xa hơn.",
+      "image": "assets/e-bike/takashi-mono-plus/tinh-nang/web/takashi-mono-plus-tn-2.webp"
     },
     {
       "icon": "screen",
       "title": "Đồng hồ Bluetooth kết nối App thông minh",
-      "text": "Đồng hồ hiển thị trực quan, báo lỗi bằng giọng nói, hỗ trợ quản lý xe tiện lợi hơn bao giờ hết."
+      "text": "Đồng hồ hiển thị trực quan, báo lỗi bằng giọng nói, hỗ trợ quản lý xe tiện lợi hơn bao giờ hết.",
+      "image": "assets/e-bike/takashi-mono-plus/tinh-nang/web/takashi-mono-plus-tn-3.webp"
     },
     {
       "icon": "wind",
       "title": "Mặt nạ trước thế hệ mới",
-      "text": "Mặt nạ trước thế hệ mới với LED demi sang trọng – nổi bật ngay cả khi bạn len lỏi trong từng con phố về đêm."
+      "text": "Mặt nạ trước thế hệ mới với LED demi sang trọng – nổi bật ngay cả khi bạn len lỏi trong từng con phố về đêm.",
+      "image": "assets/e-bike/takashi-mono-plus/tinh-nang/web/takashi-mono-plus-tn-7.webp"
     }
   ],
   "highlights": [

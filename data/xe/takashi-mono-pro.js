@@ -36,22 +36,26 @@
     {
       "icon": "light",
       "title": "Cụm đèn 3 bi LED độc quyền",
-      "text": "Takashi Mono Pro sở hữu cụm đầu đèn 3 bi LED thiết kế độc quyền, kết hợp cùng dải LED demi hiện đại và ốp sườn có họa tiết LED phát sáng."
+      "text": "Takashi Mono Pro sở hữu cụm đầu đèn 3 bi LED thiết kế độc quyền, kết hợp cùng dải LED demi hiện đại và ốp sườn có họa tiết LED phát sáng.",
+      "image": "assets/e-bike/takashi-mono-pro/tinh-nang/web/takashi-mono-pro-tn-1.webp"
     },
     {
       "icon": "wheel",
       "title": "Tay xách nhôm nguyên khối",
-      "text": "Chi tiết tay xách nhôm nguyên khối trên Takashi Mono Pro không chỉ tăng độ bền cơ học mà còn là điểm nhấn thẩm mỹ tinh tế cho tổng thể xe."
+      "text": "Chi tiết tay xách nhôm nguyên khối trên Takashi Mono Pro không chỉ tăng độ bền cơ học mà còn là điểm nhấn thẩm mỹ tinh tế cho tổng thể xe.",
+      "image": "assets/e-bike/takashi-mono-pro/tinh-nang/web/takashi-mono-pro-tn-2.webp"
     },
     {
       "icon": "card",
       "title": "Thẻ NFC & IC không dây",
-      "text": "Hệ thống thẻ NFC và IC không dây trên Takashi Mono Pro mang đến trải nghiệm mở khóa và khởi động xe hiện đại, nhanh chóng và bảo mật cao."
+      "text": "Hệ thống thẻ NFC và IC không dây trên Takashi Mono Pro mang đến trải nghiệm mở khóa và khởi động xe hiện đại, nhanh chóng và bảo mật cao.",
+      "image": "assets/e-bike/takashi-mono-pro/tinh-nang/web/takashi-mono-pro-tn-3.webp"
     },
     {
       "icon": "box",
       "title": "Cốp rộng cá tính",
-      "text": "Bên dưới vẻ ngoài cá tính và bắt mắt, Takashi Mono Pro còn gây bất ngờ với cốp xe có dung tích rộng rãi – đủ chứa mũ bảo hiểm, điện thoại, đồ dùng cá nhân mà không cần…"
+      "text": "Bên dưới vẻ ngoài cá tính và bắt mắt, Takashi Mono Pro còn gây bất ngờ với cốp xe có dung tích rộng rãi – đủ chứa mũ bảo hiểm, điện thoại, đồ dùng cá nhân mà không cần…",
+      "image": "assets/e-bike/takashi-mono-pro/tinh-nang/web/takashi-mono-pro-tn-4.webp"
     }
   ],
   "highlights": [

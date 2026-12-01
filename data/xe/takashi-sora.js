@@ -32,22 +32,26 @@
     {
       "icon": "card",
       "title": "Mở khóa thẻ NFC",
-      "text": "Takashi Sora tích hợp công nghệ mở khóa thẻ NFC và IC không dây – chỉ cần chạm thẻ là xe khởi động ngay, không cần chìa khóa truyền thống."
+      "text": "Takashi Sora tích hợp công nghệ mở khóa thẻ NFC và IC không dây – chỉ cần chạm thẻ là xe khởi động ngay, không cần chìa khóa truyền thống.",
+      "image": "assets/e-bike/takashi-sora/tinh-nang/web/takashi-sora-tn-1.webp"
     },
     {
       "icon": "battery",
       "title": "Hành trình 74km",
-      "text": "Được trang bị bộ ắc quy 48V 20Ah (4 bình 12V 20Ah) chất lượng cao, Takashi Sora có thể di chuyển tối đa 74km trong điều kiện lý tưởng sau mỗi lần sạc đầy."
+      "text": "Được trang bị bộ ắc quy 48V 20Ah (4 bình 12V 20Ah) chất lượng cao, Takashi Sora có thể di chuyển tối đa 74km trong điều kiện lý tưởng sau mỗi lần sạc đầy.",
+      "image": "assets/e-bike/takashi-sora/tinh-nang/web/takashi-sora-tn-2.webp"
     },
     {
       "icon": "shield",
       "title": "Phanh đĩa trước",
-      "text": "Hệ thống phanh đĩa trước giúp Takashi Sora giảm tốc nhanh và ổn định trong mọi tình huống giao thông."
+      "text": "Hệ thống phanh đĩa trước giúp Takashi Sora giảm tốc nhanh và ổn định trong mọi tình huống giao thông.",
+      "image": "assets/e-bike/takashi-sora/tinh-nang/web/takashi-sora-tn-3.webp"
     },
     {
       "icon": "box",
       "title": "Cốp xe thông minh",
-      "text": "Takashi Sora sở hữu ngăn cốp được thiết kế tối ưu cho nhu cầu của học sinh và sinh viên."
+      "text": "Takashi Sora sở hữu ngăn cốp được thiết kế tối ưu cho nhu cầu của học sinh và sinh viên.",
+      "image": "assets/e-bike/takashi-sora/tinh-nang/web/takashi-sora-tn-4.webp"
     }
   ],
   "highlights": [

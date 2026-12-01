@@ -8,7 +8,7 @@ window.STORE = {
   logo: "assets/brand/logo-avatar.webp",
   subtitle: "Đại lý xe điện DVMOTOR chính hãng",
   title: "Chọn mẫu xe",
-  intro: "Xe máy điện và xe đạp điện Takashi, phân phối chính hãng. Chọn một mẫu xe để xem thiết kế, tính năng, thông số và màu sắc.",
+  intro: "Xe máy điện, xe đạp điện Takashi và xe máy 50cc Kaiser của DVMOTOR, phân phối chính hãng. Chọn một mẫu xe để xem thiết kế, tính năng, thông số và màu sắc.",
   accent: "#C4303A",
   contact: {
     title: "Đến xem xe tận nơi",
@@ -22,8 +22,8 @@ window.STORE = {
   // Các khu trên trang chọn xe, theo thứ tự. Khu chưa có xe sẽ tự ẩn.
   groups: [
     { title: "Xe máy điện", models: ["takashi-pro", "takashi-crownd", "takashi-vibera"] },
-    { title: "Xe đạp điện", models: ["takashi-mono-pro", "takashi-mono-plus", "takashi-s8", "takashi-money", "takashi-sora"] },
-    { title: "Xe máy 50cc", models: [] },
+    { title: "Xe đạp điện", models: ["takashi-mono-pro", "takashi-mono-plus", "takashi-x2-plus", "takashi-s8", "takashi-money", "takashi-sora"] },
+    { title: "Xe máy 50cc", models: ["kaiser-w2", "kaiser-m2"] },
   ],
 };
 // Danh sách phẳng mọi xe (brochure dùng để kiểm tra tên xe hợp lệ)

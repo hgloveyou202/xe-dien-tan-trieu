@@ -89,6 +89,16 @@
     { id: "tinh-nang", title: "Tính năng", when: () => D.features.length, html: () => `
       <div class="page-inner">
         <h2 class="page-title" data-rise>Trang bị đi kèm</h2>
+        ${D.features.some((f) => f.image) ? `
+        <ul class="feature-cards" style="--n:${D.features.length}">
+          ${D.features.map((f) => `
+            <li class="fcard" data-rise>
+              <div class="fcard-media">${f.image
+                ? `<img src="${esc(f.image)}" alt="${esc(f.title)}" loading="lazy" decoding="async">`
+                : `<span class="fcard-icon">${icon(f.icon)}</span>`}</div>
+              <div class="fcard-body"><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>
+            </li>`).join("")}
+        </ul>` : `
         <ul class="features">
           ${D.features.map((f) => `
             <li class="feature" data-rise>
@@ -96,13 +106,13 @@
               <div><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>
             </li>`).join("")}
         </ul>
-        <div class="features-car">${car(D.hero, carName)}</div>
+        <div class="features-car">${car(D.hero, carName)}</div>`}
       </div>` },
 
     { id: "van-hanh", title: "Vận hành", cls: "perf", when: () => D.highlights.length, html: () => `
       <div class="page-inner">
         <h2 class="page-title" data-rise>Những con số khi vặn ga</h2>
-        <div class="stats">
+        <div class="stats" style="--n:${Math.min(4, Math.max(2, D.highlights.length))}">
           ${D.highlights.map((h) => `
             <div class="stat" data-rise>
               <div><span class="stat-num" data-count="${h.value}" data-dec="${h.decimals || 0}">${fmt(h.value, h.decimals)}</span><span class="stat-unit">${esc(h.unit)}</span></div>

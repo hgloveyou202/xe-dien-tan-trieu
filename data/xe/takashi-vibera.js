@@ -36,22 +36,26 @@
     {
       "icon": "gauge",
       "title": "Tốc độ 48 km/h",
-      "text": "Takashi Vibera đạt vận tốc tối đa 48 km/h nhờ động cơ điện 1500W mạnh mẽ – vượt trội so với hầu hết xe điện cùng phân khúc."
+      "text": "Takashi Vibera đạt vận tốc tối đa 48 km/h nhờ động cơ điện 1500W mạnh mẽ – vượt trội so với hầu hết xe điện cùng phân khúc.",
+      "image": "assets/e-bike/takashi-vibera/tinh-nang/web/takashi-vibera-tn-1.webp"
     },
     {
       "icon": "shield",
       "title": "Phanh đĩa trước và sau",
-      "text": "Hệ thống phanh đĩa kép (cả trước lẫn sau) của Takashi Vibera đảm bảo lực phanh mạnh, phân bố đồng đều và phản hồi nhanh trong mọi tình huống."
+      "text": "Hệ thống phanh đĩa kép (cả trước lẫn sau) của Takashi Vibera đảm bảo lực phanh mạnh, phân bố đồng đều và phản hồi nhanh trong mọi tình huống.",
+      "image": "assets/e-bike/takashi-vibera/tinh-nang/web/takashi-vibera-tn-2.webp"
     },
     {
       "icon": "card",
       "title": "Thẻ NFC",
-      "text": "Tính năng mở khóa thẻ NFC trên Takashi Vibera mang đến trải nghiệm sử dụng hiện đại và tiện lợi."
+      "text": "Tính năng mở khóa thẻ NFC trên Takashi Vibera mang đến trải nghiệm sử dụng hiện đại và tiện lợi.",
+      "image": "assets/e-bike/takashi-vibera/tinh-nang/web/takashi-vibera-tn-3.webp"
     },
     {
       "icon": "box",
       "title": "Cốp thông minh",
-      "text": "Takashi Vibera được tích hợp cốp xe dung tích hợp lý, phù hợp với nhu cầu của người đi làm và sinh viên năng động."
+      "text": "Takashi Vibera được tích hợp cốp xe dung tích hợp lý, phù hợp với nhu cầu của người đi làm và sinh viên năng động.",
+      "image": "assets/e-bike/takashi-vibera/tinh-nang/web/takashi-vibera-tn-4.webp"
     }
   ],
   "highlights": [

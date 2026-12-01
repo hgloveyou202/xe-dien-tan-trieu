@@ -15,3 +15,9 @@ assets/e-bike/*/tach-nen/*.*
 
 # Logo gốc (8 MB) chỉ giữ trên máy; trang dùng assets/brand/logo-avatar.webp
 assets/docs/logo_xe.png
+
+# Xe máy 50cc, ảnh nguồn và ảnh tính năng gốc: chỉ giữ trên máy, trang dùng bản web/
+assets/xe-50cc/*/*.*
+assets/xe-50cc/*/tach-nen/*.*
+assets/*/*/src/
+assets/*/*/tinh-nang/*.*

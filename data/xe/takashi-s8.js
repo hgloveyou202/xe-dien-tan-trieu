@@ -36,17 +36,20 @@
     {
       "icon": "wind",
       "title": "Mặt nạ thiết kế cá tính",
-      "text": "Phần mặt nạ của Takashi S8 được thiết kế với phong cách cá tính, mang lại vẻ mạnh mẽ và hiện đại cho chiếc xe."
+      "text": "Phần mặt nạ của Takashi S8 được thiết kế với phong cách cá tính, mang lại vẻ mạnh mẽ và hiện đại cho chiếc xe.",
+      "image": "assets/e-bike/takashi-s8/tinh-nang/web/takashi-s8-tn-1.webp"
     },
     {
       "icon": "gauge",
       "title": "Chế độ chạy linh hoạt",
-      "text": "Takashi S8 cung cấp hai chế độ lái: Eco, Sport giúp người sử dụng dễ dàng lựa chọn tùy theo nhu cầu và tình trạng giao thông."
+      "text": "Takashi S8 cung cấp hai chế độ lái: Eco, Sport giúp người sử dụng dễ dàng lựa chọn tùy theo nhu cầu và tình trạng giao thông.",
+      "image": "assets/e-bike/takashi-s8/tinh-nang/web/takashi-s8-tn-2.webp"
     },
     {
       "icon": "light",
       "title": "Đèn LED mạnh mẽ",
-      "text": "Hệ thống đèn LED của Takashi S8 không chỉ tạo ra ánh sáng rõ ràng và mạnh mẽ, mà còn đảm bảo an toàn khi di chuyển vào ban đêm hoặc trong điều kiện thiếu sáng."
+      "text": "Hệ thống đèn LED của Takashi S8 không chỉ tạo ra ánh sáng rõ ràng và mạnh mẽ, mà còn đảm bảo an toàn khi di chuyển vào ban đêm hoặc trong điều kiện thiếu sáng.",
+      "image": "assets/e-bike/takashi-s8/tinh-nang/web/takashi-s8-tn-3.webp"
     },
     {
       "icon": "drop",

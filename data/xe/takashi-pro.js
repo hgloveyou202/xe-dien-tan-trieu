@@ -38,22 +38,26 @@
     {
       "icon": "bolt",
       "title": "Động cơ 1500W",
-      "text": "Với công suất 1500W, Takashi Pro sở hữu động cơ mạnh nhất trong phân khúc xe điện phổ thông hiện nay."
+      "text": "Với công suất 1500W, Takashi Pro sở hữu động cơ mạnh nhất trong phân khúc xe điện phổ thông hiện nay.",
+      "image": "assets/e-bike/takashi-pro/tinh-nang/web/takashi-pro-tn-1.webp"
     },
     {
       "icon": "shield",
       "title": "Phanh đĩa trước và sau",
-      "text": "Takashi Pro được trang bị hệ thống phanh đĩa cả hai bánh – một tiêu chuẩn thường chỉ thấy trên các dòng xe cao cấp hơn."
+      "text": "Takashi Pro được trang bị hệ thống phanh đĩa cả hai bánh – một tiêu chuẩn thường chỉ thấy trên các dòng xe cao cấp hơn.",
+      "image": "assets/e-bike/takashi-pro/tinh-nang/web/takashi-pro-tn-2.webp"
     },
     {
       "icon": "card",
       "title": "NFC & IC không dây",
-      "text": "Kết hợp giữa thẻ NFC và hệ thống IC không dây, Takashi Pro cho phép người dùng mở khóa và khởi động xe nhanh chóng, tiện lợi."
+      "text": "Kết hợp giữa thẻ NFC và hệ thống IC không dây, Takashi Pro cho phép người dùng mở khóa và khởi động xe nhanh chóng, tiện lợi.",
+      "image": "assets/e-bike/takashi-pro/tinh-nang/web/takashi-pro-tn-3.webp"
     },
     {
       "icon": "box",
       "title": "Cốp xe dung tích lớn",
-      "text": "Xứng tầm với vóc dáng và đẳng cấp của dòng xe cao cấp, cốp Takashi Pro có dung tích vượt trội – dễ dàng chứa vừa mũ bảo hiểm fullface cùng các vật dụng cần thiết khác."
+      "text": "Xứng tầm với vóc dáng và đẳng cấp của dòng xe cao cấp, cốp Takashi Pro có dung tích vượt trội – dễ dàng chứa vừa mũ bảo hiểm fullface cùng các vật dụng cần thiết khác.",
+      "image": "assets/e-bike/takashi-pro/tinh-nang/web/takashi-pro-tn-4.webp"
     }
   ],
   "highlights": [
