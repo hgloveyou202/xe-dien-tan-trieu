@@ -239,7 +239,34 @@ body.brochure { overflow: hidden; }
 .price { font-weight: 800; font-size: clamp(22px, 2.4vw, 32px); margin: 24px 0; letter-spacing: -.01em; }
 .contact-list { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 4px; }
 .contact-list li { display: flex; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15.5px; }
-.contact-list span { color: var(--steel); min-width: 6em; }
+.contact-list li > span:first-child { color: var(--steel); min-width: 8em; }
+.contact-list .phones { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.contact-list .phones a { font-weight: 600; text-decoration: none; }
+.contact-list .phones a:hover { color: var(--accent); }
+.btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Link bản đồ: nổi bật để khách bấm chỉ đường */
+.map-link {
+  display: flex; align-items: center; gap: 16px; margin-top: 20px; padding: 16px 18px; max-width: 560px;
+  border-radius: 18px; text-decoration: none; color: var(--ink);
+  background: color-mix(in srgb, var(--accent) 9%, var(--paper));
+  border: 1.5px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  transition: background-color .2s, border-color .2s, transform .15s;
+}
+.map-link:hover { background: color-mix(in srgb, var(--accent) 15%, var(--paper)); border-color: var(--accent); }
+.map-link:active { transform: scale(.99); }
+.map-pin { flex: 0 0 auto; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: var(--on-accent); }
+.map-pin svg, .map-go { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.map-go { flex: 0 0 auto; margin-left: auto; color: var(--accent); }
+.map-text { display: grid; gap: 2px; }
+.map-text b { color: var(--accent); font-size: 16px; }
+.map-text span { font-size: 14.5px; color: var(--steel); line-height: 1.45; }
+
+/* Chân trang chọn xe */
+.sr-foot { padding: 0 var(--gutter) 64px; }
+.sr-foot-inner { max-width: 1320px; margin: 0 auto; padding-top: 40px; border-top: 1px solid var(--line); }
+.sr-foot h2 { font-size: clamp(26px, 3vw, 38px); font-weight: 800; letter-spacing: -.02em; margin: 0 0 8px; }
+.sr-foot .lead { margin-bottom: 20px; }
 .contact .car { --car-h: clamp(220px, 46vh, 520px); }
 
 /* ---------- Showroom (trang chọn xe) ---------- */

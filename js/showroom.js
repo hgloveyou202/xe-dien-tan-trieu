@@ -35,6 +35,12 @@
       </li>`;
   }).join("");
 
+  // Chân trang: hotline và chỉ đường
+  const foot = document.getElementById("foot");
+  if (S.contact && window.renderContact) {
+    foot.innerHTML = `<div class="sr-foot-inner"><h2>${esc(S.contact.title)}</h2><p class="lead">${esc(S.contact.text)}</p>${window.renderContact(S.contact, esc)}</div>`;
+  }
+
   grid.querySelectorAll("img").forEach((img) => img.addEventListener("error", () => {
     if (!img.src.endsWith(PLACEHOLDER)) img.src = PLACEHOLDER;
   }, { once: true }));

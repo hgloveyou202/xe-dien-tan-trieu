@@ -38,6 +38,7 @@
   const car = (src, alt, cls = "", vt = "") =>
     `<figure class="car ${cls}${framed(src) ? " framed" : ""}" data-car><img src="${esc(src || PLACEHOLDER)}" alt="${esc(alt)}" decoding="async"${vt ? ` style="view-transition-name:${vt}"` : ""}></figure>`;
   const carName = `${D.brand} ${D.model}`;
+  const contactBlock = (c) => window.renderContact(c, esc);
 
   /* ---------- Pages ---------- */
   const PAGES = [
@@ -132,15 +133,7 @@
           <h2 class="page-title" data-rise>${esc(D.contact.title)}</h2>
           <p class="lead" data-rise>${esc(D.contact.text)}</p>
           ${D.price ? `<p class="price" data-rise>${esc(D.price)}</p>` : ""}
-          <div class="actions" data-rise>
-            <a class="btn" href="tel:${esc(D.contact.phone.replace(/\s/g, ""))}">Gọi ${esc(D.contact.phone)}</a>
-            <a class="btn ghost" href="mailto:${esc(D.contact.email)}?subject=${encodeURIComponent("Hỏi về xe " + carName)}">Gửi email</a>
-          </div>
-          <ul class="contact-list" data-rise>
-            <li><span>Điện thoại</span>${esc(D.contact.phone)}</li>
-            <li><span>Email</span>${esc(D.contact.email)}</li>
-            <li><span>Địa chỉ</span>${esc(D.contact.address)}</li>
-          </ul>
+          ${contactBlock(D.contact)}
         </div>
         ${car(D.hero, carName)}
       </div>` },

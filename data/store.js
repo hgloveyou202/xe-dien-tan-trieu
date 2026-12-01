@@ -10,10 +10,12 @@ window.STORE = {
   accent: "#C4303A",
   contact: {
     title: "Đến xem xe tận nơi",
-    text: "Gọi cửa hàng để hỏi màu còn hàng và đặt lịch chạy thử.",
-    phone: "0900 000 000",
-    email: "lienhe@cuahang.example",
-    address: "Địa chỉ cửa hàng",
+    text: "Gọi hoặc nhắn Zalo để hỏi màu còn hàng và đặt lịch chạy thử.",
+    phones: ["0368.153.535", "0383.276.596"], // Hotline / Zalo
+    zalo: "0368153535",                        // số mở khi bấm nút Zalo
+    address: "18 Trục đường 16, KP. Phú Trạch, phường Tân Triều, Tp. Đồng Nai",
+    addressNote: "Cổng sau Cty Cheng Shin",
+    map: "https://maps.app.goo.gl/qDAG4WuJ8EoFNWG99",
   },
   models: [
     "takashi-mono-pro",
