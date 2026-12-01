@@ -6,22 +6,23 @@
   "summary": "Động cơ 600W, vận hành 38 km/h, đi được 67 km mỗi lần sạc.",
   "tagline": "Động cơ 600W, vận hành 38 km/h, đi được 67 km mỗi lần sạc.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-mono-pro/",
-  "hero": "assets/e-bike/takashi-mono-pro/tach-nen/takashi-mono-pro-gallery-6.png",
+  "hero": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-gallery-6.webp",
+  "cover": "assets/e-bike/takashi-mono-pro/web/takashi-mono-pro-xanh-phoi-cam.webp",
   "design": {
     "title": "Bật chất riêng – lái chuẩn gu",
     "text": "Điểm nhấn ấn tượng nhất là cụm đầu đèn 3 bi LED độc quyền kết hợp dải LED hiện đại và ốp sườn tích hợp họa tiết LED – giúp xe nổi bật cả ban ngày lẫn ban đêm."
   },
   "gallery": [
     {
-      "src": "assets/e-bike/takashi-mono-pro/tach-nen/takashi-mono-pro-gallery-6.png",
+      "src": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-gallery-6.webp",
       "label": "Xanh phối cam"
     },
     {
-      "src": "assets/e-bike/takashi-mono-pro/tach-nen/takashi-mono-pro-gallery-7.png",
+      "src": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-gallery-7.webp",
       "label": "Đen đồng"
     },
     {
-      "src": "assets/e-bike/takashi-mono-pro/tach-nen/takashi-mono-pro-gallery-8.png",
+      "src": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-gallery-8.webp",
       "label": "Trắng hồng"
     }
   ],
@@ -151,17 +152,17 @@
     {
       "name": "Xanh phối cam",
       "hex": "#BFD3C6",
-      "image": "assets/e-bike/takashi-mono-pro/tach-nen/takashi-mono-pro-gallery-6.png"
+      "image": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-gallery-6.webp"
     },
     {
       "name": "Đen đồng",
       "hex": "#2A2A2C",
-      "image": "assets/e-bike/takashi-mono-pro/tach-nen/takashi-mono-pro-gallery-7.png"
+      "image": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-gallery-7.webp"
     },
     {
       "name": "Trắng hồng",
       "hex": "#F3EEEF",
-      "image": "assets/e-bike/takashi-mono-pro/tach-nen/takashi-mono-pro-gallery-8.png"
+      "image": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-gallery-8.webp"
     }
   ]
 };

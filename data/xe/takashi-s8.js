@@ -6,22 +6,23 @@
   "summary": "Xe máy điện hai chế độ chạy Eco và Sport, đèn LED, chống nước IP67.",
   "tagline": "Xe máy điện hai chế độ chạy Eco và Sport, đèn LED, chống nước IP67.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-s8/",
-  "hero": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-mac-dinh.png",
+  "hero": "assets/e-bike/takashi-s8/tach-nen/web/takashi-s8-mac-dinh.webp",
+  "cover": "assets/e-bike/takashi-s8/web/takashi-s8-mac-dinh.webp",
   "design": {
     "title": "Dẫn bước tự do",
     "text": "Xe điện Takashi S8 – biểu tượng của sự đổi mới trong thiết kế xe điện hiện đại. Với kiểu dáng góc cạnh đầy cá tính, Takashi S8 của Thương hiệu Xe máy DVMotor không chỉ tạo ấn tượng mạnh mẽ ngay từ cái nhìn đầu tiên mà còn phản ánh phong cách sống năng động của người lái."
   },
   "gallery": [
     {
-      "src": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-mac-dinh.png",
+      "src": "assets/e-bike/takashi-s8/tach-nen/web/takashi-s8-mac-dinh.webp",
       "label": "3/4 trước"
     },
     {
-      "src": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-gallery-6.png",
+      "src": "assets/e-bike/takashi-s8/tach-nen/web/takashi-s8-gallery-6.webp",
       "label": "Chính diện"
     },
     {
-      "src": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-gallery-8.png",
+      "src": "assets/e-bike/takashi-s8/tach-nen/web/takashi-s8-gallery-8.webp",
       "label": "Phía sau"
     }
   ],
@@ -112,27 +113,27 @@
     {
       "name": "Xanh đen",
       "hex": "#1F2630",
-      "image": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-mac-dinh.png"
+      "image": "assets/e-bike/takashi-s8/tach-nen/web/takashi-s8-mac-dinh.webp"
     },
     {
       "name": "Đỏ",
       "hex": "#B3262B",
-      "image": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-gallery-1.png"
+      "image": "assets/e-bike/takashi-s8/tach-nen/web/takashi-s8-gallery-1.webp"
     },
     {
       "name": "Xanh rêu",
       "hex": "#5E6B4A",
-      "image": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-gallery-2.png"
+      "image": "assets/e-bike/takashi-s8/tach-nen/web/takashi-s8-gallery-2.webp"
     },
     {
       "name": "Đen",
       "hex": "#1E1F22",
-      "image": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-gallery-3.png"
+      "image": "assets/e-bike/takashi-s8/tach-nen/web/takashi-s8-gallery-3.webp"
     },
     {
       "name": "Xanh dương đậm",
       "hex": "#22355E",
-      "image": "assets/e-bike/takashi-s8/tach-nen/takashi-s8-gallery-4.png"
+      "image": "assets/e-bike/takashi-s8/tach-nen/web/takashi-s8-gallery-4.webp"
     }
   ]
 };

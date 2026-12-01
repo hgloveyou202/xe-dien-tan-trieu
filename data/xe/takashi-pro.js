@@ -6,18 +6,19 @@
   "summary": "Động cơ 1500W, vận hành 48 km/h, đi được 83 km mỗi lần sạc.",
   "tagline": "Động cơ 1500W, vận hành 48 km/h, đi được 83 km mỗi lần sạc.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-pro/",
-  "hero": "assets/e-bike/takashi-pro/tach-nen/takashi-pro-xam-xi-mang.png",
+  "hero": "assets/e-bike/takashi-pro/tach-nen/web/takashi-pro-xam-xi-mang.webp",
+  "cover": "assets/e-bike/takashi-pro/web/takashi-pro-gallery-2.webp",
   "design": {
     "title": "Kiến tạo tương lai – làm chủ hành trình",
     "text": "Được trang bị động cơ điện công suất lên đến 1500W, xe đạt tốc độ tối đa 48 km/h và hành trình tối đa 83km – vượt xa nhu cầu di chuyển hàng ngày."
   },
   "gallery": [
     {
-      "src": "assets/e-bike/takashi-pro/tach-nen/takashi-pro-xam-xi-mang.png",
+      "src": "assets/e-bike/takashi-pro/tach-nen/web/takashi-pro-xam-xi-mang.webp",
       "label": "3/4 trước, Xám xi măng"
     },
     {
-      "src": "assets/e-bike/takashi-pro/tach-nen/takashi-pro-xam-bac.png",
+      "src": "assets/e-bike/takashi-pro/tach-nen/web/takashi-pro-xam-bac.webp",
       "label": "3/4 trước, Xám bạc"
     }
   ],
@@ -139,12 +140,12 @@
     {
       "name": "Xám xi măng",
       "hex": "#B5B9B6",
-      "image": "assets/e-bike/takashi-pro/tach-nen/takashi-pro-xam-xi-mang.png"
+      "image": "assets/e-bike/takashi-pro/tach-nen/web/takashi-pro-xam-xi-mang.webp"
     },
     {
       "name": "Xám bạc",
       "hex": "#8E9198",
-      "image": "assets/e-bike/takashi-pro/tach-nen/takashi-pro-xam-bac.png"
+      "image": "assets/e-bike/takashi-pro/tach-nen/web/takashi-pro-xam-bac.webp"
     }
   ]
 };

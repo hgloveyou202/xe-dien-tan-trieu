@@ -6,18 +6,19 @@
   "summary": "Động cơ 600W, vận hành 37 km/h, đi được 74 km mỗi lần sạc.",
   "tagline": "Động cơ 600W, vận hành 37 km/h, đi được 74 km mỗi lần sạc.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-sora/",
-  "hero": "assets/e-bike/takashi-sora/takashi-sora-xam-mo.png",
+  "hero": "assets/e-bike/takashi-sora/web/takashi-sora-xam-mo.webp",
+  "cover": "assets/e-bike/takashi-sora/web/takashi-sora-xam-mo.webp",
   "design": {
     "title": "Chọn cá tính – đậm phong cách",
     "text": "Phần đầu xe bo tròn mềm mại kết hợp với đèn LED hiện đại tạo cảm giác tinh tế và dễ thương – đặc biệt phù hợp với học sinh nữ và Gen Z. Với động cơ điện 600W, Sora đạt vận tốc tối đa 37 km/h và hành trình lên đến 74km trong điều kiện lý tưởng."
   },
   "gallery": [
     {
-      "src": "assets/e-bike/takashi-sora/takashi-sora-xam-mo.png",
+      "src": "assets/e-bike/takashi-sora/web/takashi-sora-xam-mo.webp",
       "label": "Ngang thân, Xám mờ"
     },
     {
-      "src": "assets/e-bike/takashi-sora/takashi-sora-nau-titan.png",
+      "src": "assets/e-bike/takashi-sora/web/takashi-sora-nau-titan.webp",
       "label": "Ngang thân, Nâu titan"
     }
   ],
@@ -139,12 +140,12 @@
     {
       "name": "Xám mờ",
       "hex": "#5a5c64",
-      "image": "assets/e-bike/takashi-sora/takashi-sora-xam-mo.png"
+      "image": "assets/e-bike/takashi-sora/web/takashi-sora-xam-mo.webp"
     },
     {
       "name": "Nâu titan",
       "hex": "#b6a294",
-      "image": "assets/e-bike/takashi-sora/takashi-sora-nau-titan.png"
+      "image": "assets/e-bike/takashi-sora/web/takashi-sora-nau-titan.webp"
     }
   ]
 };

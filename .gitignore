@@ -8,3 +8,7 @@ __pycache__/
 # Chỉ dùng trên máy, không đưa lên Pages
 tools/
 data/raw/
+
+# Ảnh gốc và ảnh tách nền cỡ lớn chỉ giữ trên máy; trang dùng bản nhẹ trong web/
+assets/e-bike/*/*.*
+assets/e-bike/*/tach-nen/*.*
