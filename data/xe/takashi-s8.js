@@ -2,8 +2,13 @@
 (window.XE ||= {})["takashi-s8"] = {
   "brand": "Takashi",
   "model": "S8",
-  "prices": [],
-  "price": "Giá: liên hệ cửa hàng",
+  "prices": [
+    {
+      "value": "12.800.000 VND",
+      "note": "Bao gồm 4 bình 12V 20Ah"
+    }
+  ],
+  "price": "",
   "summary": "Xe máy điện hai chế độ chạy Eco và Sport, đèn LED, chống nước IP67.",
   "tagline": "Xe máy điện hai chế độ chạy Eco và Sport, đèn LED, chống nước IP67.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-s8/",
