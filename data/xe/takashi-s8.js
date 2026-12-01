@@ -5,7 +5,7 @@
   "prices": [
     {
       "value": "12.800.000 VND",
-      "note": "Bao gồm 4 bình 12V 20Ah"
+      "note": "Bao gồm 4 bình 12V 20Ah (48V 20Ah)"
     }
   ],
   "price": "",
@@ -75,6 +75,10 @@
         [
           "Mức tiêu thụ điện năng công bố",
           "36,07 Wh/km"
+        ],
+        [
+          "Dung tích ắc quy",
+          "48V 20Ah (4 bình 12V 20Ah)"
         ]
       ]
     },

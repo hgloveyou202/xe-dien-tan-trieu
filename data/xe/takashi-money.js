@@ -5,12 +5,12 @@
   "prices": [
     {
       "value": "14.000.000 VND",
-      "note": "Bao gồm 5 bình 12V 20Ah"
+      "note": "Bao gồm 4 bình 12V 20Ah (48V 20Ah)"
     }
   ],
   "price": "",
-  "summary": "Xe máy điện có đăng kiểm, lắp được tới 5 bình ắc quy.",
-  "tagline": "Xe máy điện có đăng kiểm, lắp được tới 5 bình ắc quy.",
+  "summary": "Xe máy điện có đăng kiểm, động cơ mạnh, thiết kế thời trang.",
+  "tagline": "Xe máy điện có đăng kiểm, động cơ mạnh, thiết kế thời trang.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-money/",
   "hero": "assets/e-bike/takashi-money/tach-nen/web/takashi-money-xam.webp",
   "cover": "assets/e-bike/takashi-money/web/takashi-money-xam.webp",
@@ -81,6 +81,10 @@
         [
           "Mức tiêu thụ điện năng công bố",
           "39,61 Wh/km"
+        ],
+        [
+          "Dung tích ắc quy",
+          "48V 20Ah (4 bình 12V 20Ah)"
         ]
       ]
     },

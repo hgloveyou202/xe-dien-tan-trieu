@@ -5,7 +5,7 @@
   "prices": [
     {
       "value": "23.500.000 VND",
-      "note": "Bao gồm 5 bình 12V 20Ah"
+      "note": "Bao gồm 5 bình 12V 20Ah (60V 20Ah)"
     }
   ],
   "price": "",
@@ -98,7 +98,7 @@
         ],
         [
           "Dung tích ắc quy",
-          "48V/23A"
+          "60V 20Ah (5 bình 12V 20Ah)"
         ]
       ]
     },
