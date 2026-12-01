@@ -13,7 +13,7 @@
   "tagline": "Xe máy điện có đăng kiểm, động cơ mạnh, thiết kế thời trang.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-money/",
   "hero": "assets/e-bike/takashi-money/tach-nen/web/takashi-money-xam.webp",
-  "cover": "assets/e-bike/takashi-money/web/takashi-money-xam.webp",
+  "cover": "assets/e-bike/takashi-money/web/takashi-money-the.webp",
   "design": {
     "title": "Mạnh, bền và đẹp",
     "text": "Nếu bạn đang tìm kiếm một mẫu xe máy điện đáp ứng đủ tiêu chí mạnh – bền – đẹp, thì Takashi Money chính là lựa chọn hoàn hảo. Không chỉ là phương tiện di chuyển thân thiện với môi trường, Takashi Money còn là “người bạn đồng hành” lý tưởng cho cuộc sống hiện đại, nơi công nghệ và phong cách gặp nhau."

@@ -1,0 +1,87 @@
+# PLAN: Brochure Xe Điện Tân Triều
+
+Cập nhật: 2026-12-01. Ghi tiến trình để làm tiếp lần sau.
+
+## Link
+
+- Netlify: https://xedientantrieu.netlify.app
+- GitHub Pages: https://hgloveyou202.github.io/xe-dien-tan-trieu/
+- Repo: https://github.com/hgloveyou202/xe-dien-tan-trieu (công khai, nhánh `main`; mỗi lần push cả hai trang tự cập nhật)
+
+## Trạng thái hiện tại
+
+**Trên máy có các commit CHƯA PUSH** (chạy `git status -sb` để xem số commit). Các thay đổi chưa lên mạng:
+
+1. Bóng đổ ôm cả bánh sau.
+2. Ảnh tách nền cắt sát đáy và bóng theo đúng bề rộng xe, sửa dứt điểm chuyện xe lơ lửng.
+3. Tiêu đề trang chủ đổi thành "Choose Your Style~".
+4. Giao diện khoá cố định, tông đỏ pastel và trắng (nền `#F4B4B4`, thẻ trắng, nhấn đỏ tươi `#D92A32`, chữ đỏ đậm `#4A0D10`).
+5. Ô xe ở trang chủ dùng banner trên trang danh mục của DVMOTOR (`*-the.*`, 2000×1200).
+
+Đã chạy thử trên máy: 11 xe, không lỗi, ảnh tải đủ. Lần tới: xem lại trên máy, rồi push.
+
+## Đã xong
+
+- **Trang chủ (`index.html`):**
+  - Thanh nổi có logo, hotline, Zalo và chỉ đường.
+  - Ba khu xe: Xe máy điện, Xe đạp điện, Xe máy 50cc.
+  - Chân trang có liên hệ.
+- **Brochure (`xe.html?xe=<tên-xe>`):**
+  - 7 trang: Bìa, Thiết kế, Tính năng, Vận hành, Thông số, Màu sắc, Liên hệ. Trang không có dữ liệu thì tự ẩn.
+  - Hoạt cảnh lật trang bằng lăn chuột, vuốt hoặc bàn phím. Nội dung tự thu nhỏ cho vừa màn hình, không có thanh cuộn.
+- **Danh sách 11 xe:**
+
+  | Khu | Xe | Giá |
+  |---|---|---|
+  | Xe máy điện | Takashi Pro | 25.500.000 (5 bình) / 31.500.000 (pin 60V 40Ah), có nút đổi giá |
+  | Xe máy điện | Takashi Crownd | 17.500.000 |
+  | Xe máy điện | Takashi Vibera | 23.500.000 |
+  | Xe đạp điện | Takashi Mono Pro | 15.500.000 |
+  | Xe đạp điện | Takashi Mono Plus | 15.000.000 |
+  | Xe đạp điện | Takashi X2 Plus | chưa có giá |
+  | Xe đạp điện | Takashi S8 | 12.800.000 |
+  | Xe đạp điện | Takashi Money | 14.000.000 |
+  | Xe đạp điện | Takashi Sora | 16.500.000 |
+  | Xe máy 50cc | Kaiser W2 | chưa có giá |
+  | Xe máy 50cc | Kaiser M2 | chưa có giá |
+
+- **Ắc quy:** 4 bình 12V 20Ah (48V 20Ah) cho mọi xe điện, trừ Pro và Vibera dùng 5 bình (60V 20Ah). Xe 50cc không ghi ắc quy và IC.
+- **Quy ước thông số:** ghi "Vận tốc vận hành" thay cho "Vận tốc tối đa", IC ghi "HFT" (chỉ xe điện).
+- **Trang Tính năng:** mỗi tính năng là một ảnh kèm nội dung, lấy từ web hãng. Money, Crownd và M2 không có ảnh tính năng nên dùng biểu tượng. M2 không có tính năng nào nên trang này tự ẩn.
+- **Liên hệ:** hotline 0368.153.535 và 0383.276.596, Zalo, Google Maps. Không có email.
+- **Favicon:** lấy từ logo cửa hàng.
+
+## Còn chờ chủ cửa hàng
+
+- [ ] **Giá:** Takashi X2 Plus, Kaiser W2, Kaiser M2.
+- [ ] **Giá Vibera bản dùng pin:** có giá là nút đổi giá tự hiện, như Takashi Pro.
+- [ ] **Xác nhận màu:**
+  - Kaiser W2: 6 màu lấy từ bộ ảnh có tem W2 (Trắng, Đen bóng, Ghi, Xanh ngọc, Xanh thiên thanh, Trắng hồng). Ảnh trong bảng màu trên web hãng là xe Kazuki RS, hãng gắn nhầm.
+  - Kaiser M2: chỉ có đỏ đen.
+  - Takashi X2 Plus: chỉ có xám mờ.
+  - Takashi Crownd: xanh petrol, tên do mình đặt.
+  - Takashi Mono Plus: kem cam, tên do mình đặt.
+- [ ] **Crownd 1500W hay 1000W:** trang hãng ghi 1500W, nhưng mã động cơ là HFT60V1000WS9.
+- [ ] **Crownd dùng 4 hay 5 bình:** đang ghi 4 bình theo quy tắc chung.
+- [ ] **Banner ô xe khác màu với danh sách màu:** banner Pro là đen đỏ, Vibera là đỏ, Mono Pro là nâu titan, trong khi brochure chỉ có các màu khác. Cần quyết định: giữ banner, hay thêm các màu đó vào danh sách màu.
+- [ ] **Ảnh khác của Money (tuỳ chọn):** chủ cửa hàng định tự tìm và gửi nguồn.
+- [ ] **Huy hiệu "Powered by Netlify":** gói miễn phí không ẩn được. Có thể gửi khách link GitHub Pages, nâng gói, hoặc chuyển sang Cloudflare Pages.
+
+## Cấu trúc và cách cập nhật
+
+- `data/store.js`: tên cửa hàng, liên hệ, các khu và thứ tự xe.
+- `data/xe/<xe>.js`: dữ liệu từng xe, sinh bằng script, có thể sửa tay.
+- `data/raw/`: dữ liệu gốc lấy từ web hãng. Thư mục này **không đưa lên repo**.
+- `assets/e-bike/`, `assets/xe-50cc/`: ảnh gốc và `tach-nen/` chỉ nằm trên máy. Trang dùng bản WebP trong `web/`.
+- `tools/` chỉ nằm trên máy, gồm:
+  - `tach-nen.html`: trình tách nền.
+  - `lay-tinh-nang.py`: lấy cặp ảnh và chữ tính năng từ web hãng.
+  - `tao-du-lieu.py`: sinh `data/xe/*.js`. Cấu hình màu, giá, ảnh bìa, ắc quy và gán ảnh tính năng nằm ở đầu file.
+  - `toi-uu-anh.py`: tạo WebP nhẹ và cắt sát đáy ảnh tách nền.
+
+**Khi đổi giá, màu hay thêm xe:**
+
+1. Sửa cấu hình ở đầu `tools/tao-du-lieu.py`. Nếu thêm xe thì thêm cả vào `data/store.js`.
+2. Chạy `python tools/tao-du-lieu.py`.
+3. Chạy `python tools/toi-uu-anh.py`.
+4. Mở thử `index.html` trên máy, rồi commit và push.

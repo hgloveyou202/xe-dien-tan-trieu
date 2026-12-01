@@ -13,7 +13,7 @@
   "tagline": "Động cơ 1500W, vận hành 48 km/h, đi được 78 km mỗi lần sạc.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-vibera/",
   "hero": "assets/e-bike/takashi-vibera/tach-nen/web/takashi-vibera-gallery-2.webp",
-  "cover": "assets/e-bike/takashi-vibera/web/takashi-vibera-den-mo.webp",
+  "cover": "assets/e-bike/takashi-vibera/web/takashi-vibera-the.webp",
   "design": {
     "title": "Tâm điểm xu hướng – bật mở cá tính",
     "text": "Takashi Vibera là mẫu xe điện mang phong cách thanh lịch và hiện đại, được thiết kế dành cho người trẻ năng động muốn có một chiếc xe vừa đẹp, vừa hiệu quả trong cuộc sống đô thị."

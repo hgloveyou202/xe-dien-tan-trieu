@@ -8,7 +8,7 @@
   "tagline": "Xe số 50cc, động cơ VDV139FMBSB, tiêu thụ 1,424 lít/100 km.",
   "source": "https://dvmotor.com.vn/san-pham/kaziser-m2/",
   "hero": "assets/xe-50cc/kaiser-m2/tach-nen/web/kaiser-m2-do-den.webp",
-  "cover": "assets/xe-50cc/kaiser-m2/web/kaiser-m2-cover.webp",
+  "cover": "assets/xe-50cc/kaiser-m2/web/kaiser-m2-the.webp",
   "design": {
     "title": "Kaiser M2",
     "text": "Mẫu xe số 50cc của DVMotor."

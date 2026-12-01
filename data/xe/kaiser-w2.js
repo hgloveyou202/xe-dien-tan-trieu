@@ -8,7 +8,7 @@
   "tagline": "Xe số 50cc, đèn LED, động cơ mạnh mẽ, thiết kế thể thao.",
   "source": "https://dvmotor.com.vn/san-pham/kaiser-w2/",
   "hero": "assets/xe-50cc/kaiser-w2/tach-nen/web/kaiser-w2-trang.webp",
-  "cover": "assets/xe-50cc/kaiser-w2/web/kaiser-w2-cover.webp",
+  "cover": "assets/xe-50cc/kaiser-w2/web/kaiser-w2-the.webp",
   "design": {
     "title": "Thể thao, ấn tượng",
     "text": "Thương hiệu Xe máy DVMotor vừa ra mắt mẫu xe máy 50cc mới nhất – Kaiser W2, một biểu tượng của sức mạnh và phong cách."

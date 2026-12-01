@@ -8,7 +8,7 @@
   "tagline": "Xe đạp điện nhỏ gọn, sàn để chân rộng, động cơ 600W.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-x2-plus/",
   "hero": "assets/e-bike/takashi-x2-plus/tach-nen/web/takashi-x2-plus-xam.webp",
-  "cover": "assets/e-bike/takashi-x2-plus/web/takashi-x2-plus-cover.webp",
+  "cover": "assets/e-bike/takashi-x2-plus/web/takashi-x2-plus-the.webp",
   "design": {
     "title": "Nhỏ gọn, thanh lịch",
     "text": "Takashi X2 là mẫu xe điện mới nhất đến từ thương hiệu xe máy DVMotor, mang đến sự kết hợp tinh tế giữa kiểu dáng nhỏ gọn, thanh lịch và khả năng di chuyển linh hoạt trong phố thị đông đúc. Xe nổi bật với thiết kế hiện đại, dễ dàng điều khiển, giúp người dùng tự tin di chuyển trên mọi nẻo đường."

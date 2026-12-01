@@ -13,7 +13,7 @@
   "tagline": "Động cơ 600W, vận hành 38 km/h, đi được 67 km mỗi lần sạc.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-mono-pro/",
   "hero": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-gallery-6.webp",
-  "cover": "assets/e-bike/takashi-mono-pro/web/takashi-mono-pro-xanh-phoi-cam.webp",
+  "cover": "assets/e-bike/takashi-mono-pro/web/takashi-mono-pro-the.webp",
   "design": {
     "title": "Bật chất riêng – lái chuẩn gu",
     "text": "Điểm nhấn ấn tượng nhất là cụm đầu đèn 3 bi LED độc quyền kết hợp dải LED hiện đại và ốp sườn tích hợp họa tiết LED – giúp xe nổi bật cả ban ngày lẫn ban đêm."

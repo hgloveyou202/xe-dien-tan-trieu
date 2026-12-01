@@ -13,7 +13,7 @@
   "tagline": "Động cơ 600W, lốp không săm 300-10, đồng hồ Bluetooth kết nối app.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-mono-plus-2/",
   "hero": "assets/e-bike/takashi-mono-plus/tach-nen/web/takashi-mono-plus-kem-cam-trang.webp",
-  "cover": "assets/e-bike/takashi-mono-plus/web/takashi-mono-plus-cover.webp",
+  "cover": "assets/e-bike/takashi-mono-plus/web/takashi-mono-plus-the.webp",
   "design": {
     "title": "Chuẩn gu hiện đại",
     "text": "Nếu bạn đang tìm kiếm một chiếc xe đạp điện thời thượng, vừa bền bỉ, vừa chuẩn gu hiện đại, Takashi Mono Plus chính là lựa chọn xứng đáng."

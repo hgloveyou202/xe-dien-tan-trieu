@@ -13,7 +13,7 @@
   "tagline": "Xe điện cao cấp, đèn LED thiết kế riêng, giảm xóc chuẩn xe máy xăng.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-crownd/",
   "hero": "assets/e-bike/takashi-crownd/tach-nen/web/takashi-crownd-xanh-trang.webp",
-  "cover": "assets/e-bike/takashi-crownd/web/takashi-crownd-cover.webp",
+  "cover": "assets/e-bike/takashi-crownd/web/takashi-crownd-the.webp",
   "design": {
     "title": "Đẹp, độc, lạ",
     "text": "Mong muốn cung cấp mẫu xe đẹp – độc – lạ nhưng vẫn mang hơi thở các dòng luxury, sau thời gian dài nghiên cứu, thử nghiệm, Thương hiệu Xe máy DVMotor Việt Nam đã ra mắt mẫu xe điện cao cấp mang tên Takashi Crownd."

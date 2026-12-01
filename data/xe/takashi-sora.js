@@ -13,7 +13,7 @@
   "tagline": "Động cơ 600W, vận hành 37 km/h, đi được 74 km mỗi lần sạc.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-sora/",
   "hero": "assets/e-bike/takashi-sora/web/takashi-sora-xam-mo.webp",
-  "cover": "assets/e-bike/takashi-sora/web/takashi-sora-xam-mo.webp",
+  "cover": "assets/e-bike/takashi-sora/web/takashi-sora-the.webp",
   "design": {
     "title": "Chọn cá tính – đậm phong cách",
     "text": "Phần đầu xe bo tròn mềm mại kết hợp với đèn LED hiện đại tạo cảm giác tinh tế và dễ thương – đặc biệt phù hợp với học sinh nữ và Gen Z. Với động cơ điện 600W, Sora đạt vận tốc tối đa 37 km/h và hành trình lên đến 74km trong điều kiện lý tưởng."

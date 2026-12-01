@@ -13,7 +13,7 @@
   "tagline": "Xe máy điện hai chế độ chạy Eco và Sport, đèn LED, chống nước IP67.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-s8/",
   "hero": "assets/e-bike/takashi-s8/tach-nen/web/takashi-s8-mac-dinh.webp",
-  "cover": "assets/e-bike/takashi-s8/web/takashi-s8-mac-dinh.webp",
+  "cover": "assets/e-bike/takashi-s8/web/takashi-s8-the.webp",
   "design": {
     "title": "Dẫn bước tự do",
     "text": "Xe điện Takashi S8 – biểu tượng của sự đổi mới trong thiết kế xe điện hiện đại. Với kiểu dáng góc cạnh đầy cá tính, Takashi S8 của Thương hiệu Xe máy DVMotor không chỉ tạo ấn tượng mạnh mẽ ngay từ cái nhìn đầu tiên mà còn phản ánh phong cách sống năng động của người lái."
