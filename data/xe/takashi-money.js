@@ -33,7 +33,7 @@
     {
       "icon": "battery",
       "title": "Quãng đường ấn tượng",
-      "text": "Trang bị 5 bình ắc quy 60V 20Ah, xe có thể di chuyển tới 70km chỉ với một lần sạc, phù hợp cho cả nhu cầu đi học, đi làm hay dạo phố."
+      "text": "Trang bị bộ ắc quy 48V 20Ah (4 bình 12V 20Ah), phù hợp cho cả nhu cầu đi học, đi làm hay dạo phố."
     },
     {
       "icon": "wind",

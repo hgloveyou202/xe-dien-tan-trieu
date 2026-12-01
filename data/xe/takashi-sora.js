@@ -37,7 +37,7 @@
     {
       "icon": "battery",
       "title": "Hành trình 74km",
-      "text": "Được trang bị bộ ắc quy 48V/23A chất lượng cao, Takashi Sora có thể di chuyển tối đa 74km trong điều kiện lý tưởng sau mỗi lần sạc đầy."
+      "text": "Được trang bị bộ ắc quy 48V 20Ah (4 bình 12V 20Ah) chất lượng cao, Takashi Sora có thể di chuyển tối đa 74km trong điều kiện lý tưởng sau mỗi lần sạc đầy."
     },
     {
       "icon": "shield",
