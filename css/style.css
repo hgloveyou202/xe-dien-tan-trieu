@@ -6,17 +6,18 @@
 @font-face { font-family: "Be Vietnam Pro"; src: url("../fonts/BeVietnamPro-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
 @font-face { font-family: "Be Vietnam Pro"; src: url("../fonts/BeVietnamPro-Black.ttf") format("truetype"); font-weight: 900; font-display: swap; }
 
-/* ---------- Tokens: giao diện tối cố định, tông đỏ rượu vang - trắng ---------- */
+/* ---------- Tokens: giao diện cố định, đỏ pastel - trắng ---------- */
 :root {
-  --wall: #3B1117;      /* nền: đỏ rượu vang đậm */
-  --paper: #4C1A21;     /* thẻ, thanh nổi: đỏ vang sáng hơn một bậc */
-  --floor: #22070B;     /* sàn phòng chụp, tối hơn nền */
-  --ink: #FFF3F1;       /* chữ chính: trắng ấm */
-  --steel: #F2C6C6;     /* chữ phụ: hồng pastel */
-  --line: #6E2C34;      /* đường kẻ */
-  --accent: #FF8E95;    /* nhấn: đỏ hồng pastel */
-  --on-accent: #3A0D12; /* chữ trên nền nhấn */
-  --shadow: rgba(12, 0, 3, .78);
+  --wall: #F4B4B4;      /* nền: đỏ pastel (sắc đỏ thật, làm nhạt) */
+  --glow: #FBDCDC;      /* quầng sáng giữa trang, như đèn phòng chụp */
+  --paper: #FFF7F6;     /* thẻ, thanh nổi: trắng ấm */
+  --floor: #E59494;     /* sàn phòng chụp: đỏ pastel đậm hơn */
+  --ink: #4A0D10;       /* chữ chính: đỏ rất đậm, dễ đọc trên nền pastel */
+  --steel: #7A2A2E;     /* chữ phụ */
+  --line: #E39A9C;      /* đường kẻ */
+  --accent: #D92A32;    /* nhấn: đỏ tươi */
+  --on-accent: #FFFFFF; /* chữ trên nền đỏ tươi */
+  --shadow: rgba(110, 12, 18, .5);
   --stage: #FFFFFF;     /* nền trắng của ảnh gốc hãng */
 
   --font: "Be Vietnam Pro", system-ui, sans-serif;
@@ -24,7 +25,7 @@
   --ease-io: cubic-bezier(.7, 0, .2, 1);
   --bar-h: 64px;
   --gutter: clamp(16px, 4vw, 56px);
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 /* ---------- Base ---------- */
@@ -96,7 +97,7 @@ body.brochure { overflow: hidden; }
   padding: calc(var(--bar-h) + 24px) var(--gutter) 104px;
   background:
     linear-gradient(to bottom, transparent 58%, var(--floor) 100%),
-    radial-gradient(90% 60% at 50% 38%, var(--paper), var(--wall) 70%);
+    radial-gradient(90% 60% at 50% 38%, var(--glow), var(--wall) 70%);
   display: flex; flex-direction: column;
 }
 .page[hidden] { display: none; }
@@ -312,7 +313,7 @@ body.brochure { overflow: hidden; }
 html:has(body.showroom), body.showroom { height: auto; }
 body.showroom {
   min-height: 100vh;
-  background: radial-gradient(100% 640px at 50% 0%, var(--paper), var(--wall)) no-repeat var(--wall);
+  background: radial-gradient(100% 640px at 50% 0%, var(--glow), var(--wall)) no-repeat var(--wall);
 }
 /* Thanh thông tin nổi của cửa hàng */
 .sr-bar { position: sticky; top: 0; z-index: 30; padding: 12px var(--gutter) 0; }

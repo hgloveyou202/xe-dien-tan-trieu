@@ -9,7 +9,7 @@ window.STORE = {
   subtitle: "Đại lý xe điện DVMOTOR chính hãng",
   title: "Choose Your Style~",
   intro: "Xe máy điện, xe đạp điện Takashi và xe máy 50cc Kaiser của DVMOTOR, phân phối chính hãng. Chọn một mẫu xe để xem thiết kế, tính năng, thông số và màu sắc.",
-  accent: "#FF8E95",
+  accent: "#D92A32",
   contact: {
     title: "Đến xem xe tận nơi",
     text: "Gọi hoặc nhắn Zalo để hỏi màu còn hàng và đặt lịch chạy thử.",
