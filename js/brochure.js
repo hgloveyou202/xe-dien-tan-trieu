@@ -191,6 +191,7 @@
     closeMenu();
 
     to.hidden = false; to.inert = false; to.scrollTop = 0;
+    fitPage(to);
     from.inert = true;
     updateChrome();
 
@@ -368,12 +369,29 @@
       const box = el.parentElement.clientWidth;
       el.style.fontSize = "100px";
       const w = el.scrollWidth || 1;
-      el.style.fontSize = Math.min(240, Math.floor((100 * box) / w)) + "px";
+      el.style.fontSize = Math.min(240, innerHeight * 0.34, Math.floor((100 * box) / w)) + "px";
     });
   }
-  document.fonts?.ready.then(fitName);
-  addEventListener("resize", fitName);
-  fitName();
+
+  // Thu nhỏ nội dung cho vừa màn hình để trang nằm gọn ở giữa, không cần cuộn.
+  // Trang quá dài (vd. thông số trên điện thoại) chỉ thu nhỏ tới mức còn dễ đọc, phần dư cuộn ngầm.
+  function fitPage(page) {
+    const inner = $(".page-inner", page);
+    if (!inner || page.hidden) return;
+    inner.style.zoom = "";
+    if (page.classList.contains("cover")) fitName();
+    const cs = getComputedStyle(page);
+    const avail = page.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    const h = inner.getBoundingClientRect().height;
+    const min = innerWidth < 641 ? 0.82 : 0.6;
+    if (h > avail) inner.style.zoom = Math.max(min, avail / h).toFixed(3);
+  }
+  let resizeRaf = 0;
+  addEventListener("resize", () => {
+    cancelAnimationFrame(resizeRaf);
+    resizeRaf = requestAnimationFrame(() => fitPage(pages[cur]));
+  });
+  document.fonts?.ready.then(() => fitPage(pages[cur]));
 
   /* ---------- Start ---------- */
   const start = indexOf(location.hash.slice(1));
@@ -382,6 +400,7 @@
     pages[start].hidden = false; pages[start].inert = false;
     cur = start;
   }
+  fitPage(pages[cur]);
   updateChrome();
   // Đến từ trang chọn xe bằng view transition: ảnh đã bay vào sẵn, chỉ cho chữ nổi lên
   let vt = null; try { vt = sessionStorage.getItem("vt"); } catch {}

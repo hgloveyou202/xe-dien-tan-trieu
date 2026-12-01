@@ -113,6 +113,9 @@ body.brochure { overflow: hidden; }
   display: flex; flex-direction: column;
 }
 .page[hidden] { display: none; }
+/* Ẩn thanh cuộn: nội dung tự thu nhỏ cho vừa, phần dư (nếu có) vẫn cuộn được bằng chuột/vuốt */
+.page { scrollbar-width: none; }
+.page::-webkit-scrollbar { display: none; }
 .page-inner { width: 100%; max-width: 1280px; margin: auto; }
 
 .page-title {
