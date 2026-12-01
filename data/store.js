@@ -6,7 +6,7 @@
 window.STORE = {
   name: "Xe Điện Tân Triều",
   logo: "assets/brand/logo-avatar.webp",
-  subtitle: "Đại lý xe điện Takashi chính hãng",
+  subtitle: "Đại lý xe điện DVMOTOR chính hãng",
   title: "Chọn mẫu xe",
   intro: "Xe máy điện và xe đạp điện Takashi, phân phối chính hãng. Chọn một mẫu xe để xem thiết kế, tính năng, thông số và màu sắc.",
   accent: "#C4303A",
