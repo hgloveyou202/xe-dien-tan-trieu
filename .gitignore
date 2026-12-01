@@ -12,3 +12,6 @@ data/raw/
 # Ảnh gốc và ảnh tách nền cỡ lớn chỉ giữ trên máy; trang dùng bản nhẹ trong web/
 assets/e-bike/*/*.*
 assets/e-bike/*/tach-nen/*.*
+
+# Logo gốc (8 MB) chỉ giữ trên máy; trang dùng assets/brand/logo-avatar.webp
+assets/docs/logo_xe.png

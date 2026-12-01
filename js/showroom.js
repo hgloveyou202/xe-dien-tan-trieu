@@ -6,7 +6,29 @@
 
   document.documentElement.style.setProperty("--accent", S.accent || "#2747C8");
   document.title = `${S.title} | ${S.name}`;
-  document.querySelector(".store-name").textContent = S.name;
+  // Thanh nổi: logo, tên cửa hàng và liên hệ nhanh
+  const c = S.contact || {};
+  const phone = (c.phones || [])[0];
+  const ico = {
+    call: '<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/>',
+    chat: '<path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/>',
+    pin: '<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+  };
+  const svg = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ico[k]}</svg>`;
+  document.getElementById("bar").innerHTML = `
+    <div class="sr-bar-inner">
+      <a class="sr-brand" href="./" aria-label="${esc(S.name)}, trang chủ">
+        ${S.logo ? `<img class="sr-logo" src="${esc(S.logo)}" alt="" width="48" height="48">` : ""}
+        <span class="sr-brand-text"><b>${esc(S.name)}</b>${S.subtitle ? `<span>${esc(S.subtitle)}</span>` : ""}</span>
+      </a>
+      <nav class="sr-quick" aria-label="Liên hệ nhanh">
+        ${phone ? `<a class="sr-q primary" href="tel:${esc(phone.replace(/[^\d+]/g, ""))}" aria-label="Gọi ${esc(phone)}">${svg("call")}<span>${esc(phone)}</span></a>` : ""}
+        ${c.zalo ? `<a class="sr-q" href="https://zalo.me/${esc(c.zalo.replace(/\D/g, ""))}" target="_blank" rel="noopener" aria-label="Nhắn Zalo">${svg("chat")}<span>Zalo</span></a>` : ""}
+        ${c.map ? `<a class="sr-q" href="${esc(c.map)}" target="_blank" rel="noopener" aria-label="Chỉ đường trên Google Maps">${svg("pin")}<span>Chỉ đường</span></a>` : ""}
+      </nav>
+    </div>`;
+  const bar = document.getElementById("bar");
+  addEventListener("scroll", () => bar.classList.toggle("scrolled", scrollY > 8), { passive: true });
   document.querySelector(".sr-title").textContent = S.title;
   document.querySelector(".sr-intro").textContent = S.intro;
 

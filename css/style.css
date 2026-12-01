@@ -292,11 +292,48 @@ body.brochure { overflow: hidden; }
 /* ---------- Showroom (trang chọn xe) ---------- */
 @view-transition { navigation: auto; }
 ::view-transition-group(*) { animation-duration: .55s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+/* Trang chọn xe cuộn cả trang: body phải cao theo nội dung để thanh nổi dính được */
+html:has(body.showroom), body.showroom { height: auto; }
 body.showroom {
   min-height: 100vh;
   background: radial-gradient(100% 640px at 50% 0%, var(--paper), var(--wall)) no-repeat var(--wall);
 }
-.sr-head { display: flex; align-items: center; height: var(--bar-h); padding: 0 var(--gutter); font-weight: 800; font-size: 18px; }
+/* Thanh thông tin nổi của cửa hàng */
+.sr-bar { position: sticky; top: 0; z-index: 30; padding: 12px var(--gutter) 0; }
+.sr-bar-inner {
+  max-width: 1320px; margin: 0 auto; display: flex; align-items: center; gap: 16px; padding: 8px 8px 8px 10px;
+  border-radius: 999px; background: color-mix(in srgb, var(--paper) 82%, transparent);
+  backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  box-shadow: 0 10px 30px -18px var(--shadow); transition: box-shadow .25s;
+}
+.sr-bar.scrolled .sr-bar-inner { box-shadow: 0 16px 40px -18px var(--shadow); }
+.sr-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; min-width: 0; }
+.sr-logo { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; display: block; }
+.sr-brand-text { display: grid; line-height: 1.2; min-width: 0; }
+.sr-brand-text b { font-size: 17px; font-weight: 800; letter-spacing: -.01em; white-space: nowrap; }
+.sr-brand-text span { font-size: 13px; color: var(--steel); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sr-quick { display: flex; gap: 8px; margin-left: auto; }
+.sr-q {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px;
+  text-decoration: none; font-size: 14px; font-weight: 600; color: var(--ink);
+  border: 1px solid color-mix(in srgb, var(--ink) 18%, transparent); transition: background-color .2s, border-color .2s;
+}
+.sr-q:hover { background: color-mix(in srgb, var(--ink) 6%, transparent); }
+.sr-q.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.sr-q.primary:hover { filter: brightness(1.08); background: var(--accent); }
+.sr-q svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 720px) {
+  .sr-bar { padding-top: 8px; }
+  .sr-bar-inner { gap: 10px; padding: 6px 6px 6px 6px; }
+  .sr-logo { width: 42px; height: 42px; }
+  .sr-brand-text b { font-size: 15px; }
+  .sr-brand-text span { font-size: 12px; }
+  .sr-q { width: 44px; padding: 0; justify-content: center; }
+  .sr-q span { display: none; }
+  .sr-quick { gap: 6px; }
+}
+@media (max-width: 380px) { .sr-brand-text span { display: none; } }
 .sr-main { max-width: 1320px; margin: 0 auto; padding: clamp(24px, 6vh, 72px) var(--gutter) 96px; }
 .sr-title { font-weight: 900; font-size: clamp(44px, 7vw, 104px); letter-spacing: -.045em; line-height: .95; margin: 0 0 20px; }
 .sr-intro { margin-bottom: clamp(32px, 6vh, 64px); }
