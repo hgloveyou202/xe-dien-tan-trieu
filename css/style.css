@@ -6,37 +6,24 @@
 @font-face { font-family: "Be Vietnam Pro"; src: url("../fonts/BeVietnamPro-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
 @font-face { font-family: "Be Vietnam Pro"; src: url("../fonts/BeVietnamPro-Black.ttf") format("truetype"); font-weight: 900; font-display: swap; }
 
-/* ---------- Tokens: "phòng chụp xe" ---------- */
+/* ---------- Tokens: giao diện tối cố định, tông đỏ rượu vang - trắng ---------- */
 :root {
-  --wall: #FBF3F2;      /* tường phòng chụp: trắng ngà pha hồng */
-  --paper: #FFFDFC;     /* vùng sáng giữa tường */
-  --floor: #F0D9D7;     /* sàn hồng phấn */
-  --ink: #2B1B1D;       /* chữ chính: nâu đỏ rất đậm */
-  --steel: #725C5F;     /* chữ phụ */
-  --line: #E8D1CF;      /* đường kẻ */
-  --accent: #C4303A;    /* đỏ thương hiệu, ghi đè từ data/store.js */
-  --on-accent: #FFFFFF;
-  --shadow: rgba(110, 35, 42, .26);
+  --wall: #3B1117;      /* nền: đỏ rượu vang đậm */
+  --paper: #4C1A21;     /* thẻ, thanh nổi: đỏ vang sáng hơn một bậc */
+  --floor: #22070B;     /* sàn phòng chụp, tối hơn nền */
+  --ink: #FFF3F1;       /* chữ chính: trắng ấm */
+  --steel: #F2C6C6;     /* chữ phụ: hồng pastel */
+  --line: #6E2C34;      /* đường kẻ */
+  --accent: #FF8E95;    /* nhấn: đỏ hồng pastel */
+  --on-accent: #3A0D12; /* chữ trên nền nhấn */
+  --shadow: rgba(12, 0, 3, .78);
+  --stage: #FFFFFF;     /* nền trắng của ảnh gốc hãng */
 
   --font: "Be Vietnam Pro", system-ui, sans-serif;
   --ease-out: cubic-bezier(.2, .8, .2, 1);
   --ease-io: cubic-bezier(.7, 0, .2, 1);
   --bar-h: 64px;
   --gutter: clamp(16px, 4vw, 56px);
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --wall: #221719; --paper: #2E2023; --floor: #170E10;
-    --ink: #F7EDED; --steel: #C9B3B6; --line: #4A363A; --shadow: rgba(0, 0, 0, .7);
-    --accent: #EE6A70 !important; --on-accent: #2B1B1D;
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --wall: #221719; --paper: #2E2023; --floor: #170E10;
-  --ink: #F7EDED; --steel: #C9B3B6; --line: #4A363A; --shadow: rgba(0, 0, 0, .7);
-  --accent: #EE6A70 !important; --on-accent: #2B1B1D;
   color-scheme: dark;
 }
 
@@ -126,16 +113,19 @@ body.brochure { overflow: hidden; }
 
 /* Car on studio floor */
 .car { position: relative; margin: 0 auto; width: 100%; height: var(--car-h, 44vh); }
-/* translate (không dùng transform) để không đụng hoạt cảnh xe chạy vào; bù lề trong suốt ~2% ở đáy ảnh tách nền */
-.car img { width: 100%; height: 100%; object-fit: contain; object-position: center bottom; position: relative; z-index: 1; translate: 0 2%; }
-.car::after { /* bóng đổ: cao và mềm để ôm cả bánh sau (cao hơn) lẫn bánh trước ở ảnh góc 3/4 */
-  content: ""; position: absolute; left: 50%; bottom: -1%; height: 15%;
-  width: min(88%, calc(var(--car-h, 44vh) * 1.75)); transform: translateX(-50%);
-  background:
-    radial-gradient(closest-side at 50% 78%, var(--shadow), transparent 70%),
-    radial-gradient(closest-side at 50% 60%, color-mix(in srgb, var(--shadow) 45%, transparent), transparent);
+/* Ảnh tách nền đã cắt sát đáy (tools/toi-uu-anh.py) nên bánh xe chạm đúng mép dưới khung.
+   --img-w: bề rộng thật của xe đang hiển thị (JS tính theo object-fit: contain) -> bóng luôn vừa với xe. */
+.car img { width: 100%; height: 100%; object-fit: contain; object-position: center bottom; position: relative; z-index: 1; }
+.car::before, .car::after { content: ""; position: absolute; left: 50%; transform: translateX(-50%); pointer-events: none; }
+.car::after { /* bóng mềm: đủ cao để ôm cả bánh sau ở ảnh góc 3/4 */
+  bottom: -3%; height: 16%; width: calc(var(--img-w, 70%) * 1.02);
+  background: radial-gradient(closest-side at 50% 70%, color-mix(in srgb, var(--shadow) 70%, transparent), transparent);
 }
-.car.framed img { translate: none; }
+.car::before { /* bóng tiếp đất: mỏng, đậm, ngay dưới bánh */
+  bottom: -1.2%; height: 4%; width: calc(var(--img-w, 70%) * .86); z-index: 0;
+  background: radial-gradient(closest-side, var(--shadow), transparent);
+}
+.car.framed::before { display: none; }
 
 /* Ảnh gốc chưa tách nền: hiện nguyên ảnh trong khung bo góc */
 .car.framed { display: flex; align-items: flex-end; justify-content: center; }
@@ -143,7 +133,7 @@ body.brochure { overflow: hidden; }
   box-shadow: 0 24px 48px -28px var(--shadow); }
 .car.framed::after { display: none; }
 /* Ảnh gốc của hãng trên trang chọn xe: nền trắng như ảnh bảng màu */
-.tile-stage.framed { padding: 0; background: #FFFFFF; }
+.tile-stage.framed { padding: 0; background: var(--stage); }
 .tile-stage.framed::after { display: none; }
 .tile-stage.framed img { inset: 10px; width: calc(100% - 20px); height: calc(100% - 20px); object-fit: contain; object-position: center; }
 .tile a:hover .tile-stage.framed img { transform: scale(1.03); }

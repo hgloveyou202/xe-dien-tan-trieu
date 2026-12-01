@@ -179,6 +179,16 @@
     if (!img.src.endsWith(PLACEHOLDER)) img.src = PLACEHOLDER;
   }, { once: true }));
 
+  // Bóng đổ vừa đúng bề rộng xe: tính bề rộng thật của ảnh sau object-fit: contain (theo % khung)
+  function fitShadow(img) {
+    const f = img.parentElement;
+    if (!img.naturalWidth || !f.clientWidth || !f.clientHeight) return;
+    const s = Math.min(f.clientWidth / img.naturalWidth, f.clientHeight / img.naturalHeight);
+    f.style.setProperty("--img-w", ((img.naturalWidth * s) / f.clientWidth * 100).toFixed(2) + "%");
+  }
+  const fitShadows = (scope) => $$("[data-car] img", scope).forEach(fitShadow);
+  $$("[data-car] img", stage).forEach((img) => img.addEventListener("load", () => fitShadow(img)));
+
   /* ---------- Navigation ---------- */
   let cur = 0;
   let busy = false;
@@ -211,6 +221,7 @@
 
     to.hidden = false; to.inert = false; to.scrollTop = 0;
     fitPage(to);
+    fitShadows(to);
     from.inert = true;
     updateChrome();
 
@@ -419,7 +430,7 @@
   let resizeRaf = 0;
   addEventListener("resize", () => {
     cancelAnimationFrame(resizeRaf);
-    resizeRaf = requestAnimationFrame(() => fitPage(pages[cur]));
+    resizeRaf = requestAnimationFrame(() => { fitPage(pages[cur]); fitShadows(pages[cur]); });
   });
   document.fonts?.ready.then(() => fitPage(pages[cur]));
 
@@ -431,6 +442,7 @@
     cur = start;
   }
   fitPage(pages[cur]);
+  fitShadows(pages[cur]);
   updateChrome();
   // Đến từ trang chọn xe bằng view transition: ảnh đã bay vào sẵn, chỉ cho chữ nổi lên
   let vt = null; try { vt = sessionStorage.getItem("vt"); } catch {}
