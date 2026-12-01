@@ -5,11 +5,13 @@
   "prices": [
     {
       "value": "25.500.000 VND",
-      "note": "Bao gồm 5 bình 12V 20Ah (60V 20Ah)"
+      "note": "Bao gồm 5 bình 12V 20Ah (60V 20Ah)",
+      "label": "dùng ắc quy"
     },
     {
       "value": "31.500.000 VND",
-      "note": "Bao gồm pin 60V 40Ah"
+      "note": "Bao gồm pin 60V 40Ah",
+      "label": "dùng pin"
     }
   ],
   "price": "",

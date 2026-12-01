@@ -165,6 +165,16 @@ body.brochure { overflow: hidden; }
 .price-opt b { font-weight: 800; font-size: clamp(22px, 2.3vw, 30px); letter-spacing: -.015em; line-height: 1.15; font-variant-numeric: tabular-nums; }
 .price-opt span { font-size: 14px; color: var(--steel); }
 .contact .prices { margin: 24px 0; }
+.prices.switchable { align-items: center; }
+.price-switch {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; cursor: pointer;
+  border-radius: 999px; font-size: 14px; font-weight: 600; color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent); border: 1.5px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  transition: background-color .2s, border-color .2s, scale .15s;
+}
+.price-switch:hover { background: color-mix(in srgb, var(--accent) 16%, transparent); border-color: var(--accent); }
+.price-switch:active { scale: .97; }
+.price-switch svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn {

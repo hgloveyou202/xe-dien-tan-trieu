@@ -40,10 +40,17 @@
   const carName = `${D.brand} ${D.model}`;
   const contactBlock = (c) => window.renderContact(c, esc);
   // Giá bán: một hoặc nhiều lựa chọn (vd. ắc quy hoặc pin lithium)
-  const priceBlock = () => D.prices?.length
-    ? `<div class="prices" data-rise>${D.prices.map((p) => `
-        <div class="price-opt"><b>${esc(p.value)}</b>${p.note ? `<span>${esc(p.note)}</span>` : ""}</div>`).join("")}
+  const swapIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg>';
+  let priceIdx = 0;
+  const priceOpt = (p) => `<b>${esc(p.value)}</b>${p.note ? `<span>${esc(p.note)}</span>` : ""}`;
+  const switchLabel = (i) => `Xem giá ${D.prices[(i + 1) % D.prices.length].label || "khác"}`;
+  const priceBlock = () => D.prices?.length > 1
+    ? `<div class="prices switchable" data-rise>
+        <div class="price-opt" aria-live="polite">${priceOpt(D.prices[0])}</div>
+        <button class="price-switch" type="button" data-price-switch>${swapIcon}<span>${esc(switchLabel(0))}</span></button>
       </div>`
+    : D.prices?.length
+    ? `<div class="prices" data-rise><div class="price-opt">${priceOpt(D.prices[0])}</div></div>`
     : `<div class="prices" data-rise><div class="price-opt"><b>Giá liên hệ</b><span>Gọi cửa hàng để biết giá mới nhất</span></div></div>`;
 
   /* ---------- Pages ---------- */
@@ -282,6 +289,17 @@
       $$("[data-shot]", page).forEach((b) => b.setAttribute("aria-pressed", String(b === shot)));
       swapImage($(".gallery-view img", page), g.src, `${carName} — ${g.label}`);
       $(".gallery-view [data-car]", page).classList.toggle("framed", framed(g.src));
+    }
+    // Đổi giá (ắc quy / pin): cập nhật mọi khối giá trên các trang
+    if (e.target.closest("[data-price-switch]")) {
+      priceIdx = (priceIdx + 1) % D.prices.length;
+      $$(".prices.switchable").forEach((box) => {
+        const opt = $(".price-opt", box);
+        opt.innerHTML = priceOpt(D.prices[priceIdx]);
+        $(".price-switch span", box).textContent = switchLabel(priceIdx);
+        if (!reduceMotion.matches) opt.animate([{ opacity: 0, transform: "translateY(8px)" }, { opacity: 1, transform: "none" }], { duration: 260, easing: "cubic-bezier(.2,.8,.2,1)" });
+      });
+      return;
     }
     const sw = e.target.closest("[data-color]");
     if (sw) {
