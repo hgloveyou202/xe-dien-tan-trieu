@@ -85,6 +85,15 @@
       ]
     },
     {
+      "group": "Trang bị",
+      "rows": [
+        [
+          "IC",
+          "HFT"
+        ]
+      ]
+    },
+    {
       "group": "Thông tin đăng kiểm",
       "rows": [
         [
