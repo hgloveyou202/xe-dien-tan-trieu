@@ -3,8 +3,8 @@
   "brand": "Takashi",
   "model": "Sora",
   "price": "Giá: liên hệ cửa hàng",
-  "summary": "Động cơ 600W, tối đa 37 km/h, đi được 74 km mỗi lần sạc.",
-  "tagline": "Động cơ 600W, tối đa 37 km/h, đi được 74 km mỗi lần sạc.",
+  "summary": "Động cơ 600W, vận hành 37 km/h, đi được 74 km mỗi lần sạc.",
+  "tagline": "Động cơ 600W, vận hành 37 km/h, đi được 74 km mỗi lần sạc.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-sora/",
   "hero": "assets/e-bike/takashi-sora/takashi-sora-xam-mo.png",
   "design": {
@@ -54,7 +54,7 @@
       "value": 37.0,
       "decimals": 0,
       "unit": "km/h",
-      "label": "Vận tốc tối đa"
+      "label": "Vận tốc vận hành"
     },
     {
       "value": 74.0,

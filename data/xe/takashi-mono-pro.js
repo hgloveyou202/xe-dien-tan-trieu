@@ -3,8 +3,8 @@
   "brand": "Takashi",
   "model": "Mono Pro",
   "price": "Giá: liên hệ cửa hàng",
-  "summary": "Động cơ 600W, tối đa 38 km/h, đi được 67 km mỗi lần sạc.",
-  "tagline": "Động cơ 600W, tối đa 38 km/h, đi được 67 km mỗi lần sạc.",
+  "summary": "Động cơ 600W, vận hành 38 km/h, đi được 67 km mỗi lần sạc.",
+  "tagline": "Động cơ 600W, vận hành 38 km/h, đi được 67 km mỗi lần sạc.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-mono-pro/",
   "hero": "assets/e-bike/takashi-mono-pro/tach-nen/takashi-mono-pro-gallery-6.png",
   "design": {
@@ -58,7 +58,7 @@
       "value": 38.0,
       "decimals": 0,
       "unit": "km/h",
-      "label": "Vận tốc tối đa"
+      "label": "Vận tốc vận hành"
     },
     {
       "value": 67.0,

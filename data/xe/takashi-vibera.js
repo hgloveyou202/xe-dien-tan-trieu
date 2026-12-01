@@ -3,8 +3,8 @@
   "brand": "Takashi",
   "model": "Vibera",
   "price": "Giá: liên hệ cửa hàng",
-  "summary": "Động cơ 1500W, tối đa 48 km/h, đi được 78 km mỗi lần sạc.",
-  "tagline": "Động cơ 1500W, tối đa 48 km/h, đi được 78 km mỗi lần sạc.",
+  "summary": "Động cơ 1500W, vận hành 48 km/h, đi được 78 km mỗi lần sạc.",
+  "tagline": "Động cơ 1500W, vận hành 48 km/h, đi được 78 km mỗi lần sạc.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-vibera/",
   "hero": "assets/e-bike/takashi-vibera/tach-nen/takashi-vibera-gallery-2.png",
   "design": {
@@ -58,7 +58,7 @@
       "value": 48.0,
       "decimals": 0,
       "unit": "km/h",
-      "label": "Vận tốc tối đa"
+      "label": "Vận tốc vận hành"
     },
     {
       "value": 78.0,
