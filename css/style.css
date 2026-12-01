@@ -126,12 +126,16 @@ body.brochure { overflow: hidden; }
 
 /* Car on studio floor */
 .car { position: relative; margin: 0 auto; width: 100%; height: var(--car-h, 44vh); }
-.car img { width: 100%; height: 100%; object-fit: contain; object-position: center bottom; position: relative; z-index: 1; }
-.car::after { /* bóng đổ dưới xe */
-  content: ""; position: absolute; left: 50%; bottom: -3%; height: 8%;
-  width: min(86%, calc(var(--car-h, 44vh) * 1.7)); transform: translateX(-50%);
-  background: radial-gradient(closest-side, var(--shadow), transparent);
+/* translate (không dùng transform) để không đụng hoạt cảnh xe chạy vào; bù lề trong suốt ~2% ở đáy ảnh tách nền */
+.car img { width: 100%; height: 100%; object-fit: contain; object-position: center bottom; position: relative; z-index: 1; translate: 0 2%; }
+.car::after { /* bóng đổ: cao và mềm để ôm cả bánh sau (cao hơn) lẫn bánh trước ở ảnh góc 3/4 */
+  content: ""; position: absolute; left: 50%; bottom: -1%; height: 15%;
+  width: min(88%, calc(var(--car-h, 44vh) * 1.75)); transform: translateX(-50%);
+  background:
+    radial-gradient(closest-side at 50% 78%, var(--shadow), transparent 70%),
+    radial-gradient(closest-side at 50% 60%, color-mix(in srgb, var(--shadow) 45%, transparent), transparent);
 }
+.car.framed img { translate: none; }
 
 /* Ảnh gốc chưa tách nền: hiện nguyên ảnh trong khung bo góc */
 .car.framed { display: flex; align-items: flex-end; justify-content: center; }
