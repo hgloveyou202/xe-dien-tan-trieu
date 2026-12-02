@@ -162,6 +162,21 @@
       "name": "Xám tinh vân",
       "hex": "#B9BCC3",
       "image": "assets/e-bike/takashi-s8/web/takashi-s8-xam-tinh-van.webp"
+    },
+    {
+      "name": "Xanh tím",
+      "hex": "#22356B",
+      "image": "assets/e-bike/takashi-s8/web/takashi-s8-xanh-tim.webp"
+    },
+    {
+      "name": "Đen tem đỏ",
+      "hex": "#1E1B1B",
+      "image": "assets/e-bike/takashi-s8/web/takashi-s8-den-tem-do.webp"
+    },
+    {
+      "name": "Đen tem bạc",
+      "hex": "#1D1D1F",
+      "image": "assets/e-bike/takashi-s8/web/takashi-s8-den-tem-bac.webp"
     }
   ]
 };

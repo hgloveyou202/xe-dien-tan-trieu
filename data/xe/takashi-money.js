@@ -132,6 +132,11 @@
       "image": "assets/e-bike/takashi-money/tach-nen/web/takashi-money-xam.webp"
     },
     {
+      "name": "Xám mờ",
+      "hex": "#9A9A9C",
+      "image": "assets/e-bike/takashi-money/web/takashi-money-xam-mo.webp"
+    },
+    {
       "name": "Xám khói",
       "hex": "#7D7B7E",
       "image": "assets/e-bike/takashi-money/web/takashi-money-xam-khoi.webp"
