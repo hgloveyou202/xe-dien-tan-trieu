@@ -9,6 +9,13 @@
   D.hero ||= D.colors[0]?.image || D.gallery[0]?.src;
   const PLACEHOLDER = "assets/e-bike/placeholder.svg";
   const GAL = window.GALLERY?.[SLUG] || []; // danh sách ảnh do tools/tao-thu-vien.py tạo
+  const altOf = (g, i) => g.alt ? `${D.brand} ${D.model}: ${g.alt}` : `${D.brand} ${D.model}, ảnh ${i + 1}`;
+  // Chia ảnh vào 2 cột theo thứ tự: mỗi ảnh vào cột đang thấp hơn -> đọc gần như từng hàng từ trái sang phải
+  function galleryColumns() {
+    const cols = [[], []], h = [0, 0];
+    GAL.forEach((g, i) => { const k = h[0] <= h[1] ? 0 : 1; cols[k].push({ g, i }); h[k] += g.h / g.w; });
+    return cols;
+  }
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -157,14 +164,14 @@
     { id: "thu-vien", title: "Thư viện ảnh", cls: "gallery", when: () => GAL.length, html: () => `
       <div class="page-inner">
         <h2 class="page-title" data-rise>Thư viện ảnh</h2>
-        <ul class="gal">
-          ${GAL.map((g, i) => `
+        <div class="gal">
+          ${galleryColumns().map((col) => `<ul class="gal-col">${col.map(({ g, i }) => `
             <li${i < 6 ? " data-rise" : ""}>
-              <button class="gal-item" type="button" data-zoom="${i}" aria-label="Xem ảnh ${i + 1} trên ${GAL.length}">
-                <img src="${esc(g.src)}" alt="${esc(g.alt || `${carName}, ảnh ${i + 1}`)}" width="${g.w}" height="${g.h}" style="aspect-ratio:${g.w}/${g.h}" loading="${i < 4 ? "eager" : "lazy"}" decoding="async">
+              <button class="gal-item" type="button" data-zoom="${i}" aria-label="Xem ảnh ${i + 1} trên ${GAL.length}: ${esc(altOf(g, i))}">
+                <img src="${esc(g.src)}" alt="${esc(altOf(g, i))}" width="${g.w}" height="${g.h}" style="aspect-ratio:${g.w}/${g.h}" loading="${i < 4 ? "eager" : "lazy"}" decoding="async">
               </button>
-            </li>`).join("")}
-        </ul>
+            </li>`).join("")}</ul>`).join("")}
+        </div>
       </div>` },
 
     { id: "lien-he", title: "Liên hệ", cls: "contact", html: () => `
@@ -346,12 +353,12 @@
   function showLightbox(i, dir = 0) {
     const n = GAL.length, el = ensureLightbox(), img = $(".lb-img", el);
     lb.i = (i + n) % n;
-    img.src = GAL[lb.i].src;
-    img.alt = GAL[lb.i].alt || `${carName}, ảnh ${lb.i + 1}`;
+    img.src = GAL[lb.i].full || GAL[lb.i].src; // bản phóng to giữ độ nét
+    img.alt = altOf(GAL[lb.i], lb.i);
     $(".lb-count", el).textContent = `${lb.i + 1} / ${n}`;
     $$(".lb-prev, .lb-next", el).forEach((b) => (b.hidden = n < 2));
     if (dir && !reduceMotion.matches) img.animate([{ opacity: 0, transform: `translateX(${dir * 28}px)` }, { opacity: 1, transform: "none" }], { duration: 260, easing: "cubic-bezier(.2,.8,.2,1)" });
-    for (const k of [lb.i + 1, lb.i - 1]) new Image().src = GAL[(k + n) % n].src; // nạp sẵn ảnh kế bên
+    for (const k of [lb.i + 1, lb.i - 1]) { const g = GAL[(k + n) % n]; new Image().src = g.full || g.src; } // nạp sẵn ảnh kế bên
   }
   function openLightbox(i, from) {
     const el = ensureLightbox();

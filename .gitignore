@@ -24,3 +24,6 @@ assets/*/*/tinh-nang/*.*
 
 # Thư viện ảnh: ảnh gốc chỉ giữ trên máy, trang dùng bản web/ do tools/tao-thu-vien.py tạo
 assets/*/*/thu-vien/*.*
+
+# Ảnh nguồn do chủ cửa hàng import (chọn số để gắn bìa / thư viện)
+assets/*/*/source/
