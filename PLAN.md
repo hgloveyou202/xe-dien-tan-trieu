@@ -53,6 +53,18 @@ Cập nhật: 2026-12-02. Ghi tiến trình để làm tiếp lần sau.
 - **Liên hệ:** hotline 0368.153.535 và 0383.276.596, Zalo, Google Maps. Không có email.
 - **Favicon:** lấy từ logo cửa hàng.
 
+## Thư viện ảnh (đã làm xong phần code, chờ ảnh)
+
+Mỗi xe có thêm trang "Thư viện ảnh": 2 cột, bấm vào ảnh để xem phóng to (mũi tên, vuốt, phím Esc). Xe nào chưa có ảnh thì trang tự ẩn.
+
+Cách thêm ảnh:
+
+1. Chép ảnh vào `assets/e-bike/<tên-xe>/thu-vien/` (xe máy 50cc thì `assets/xe-50cc/<tên-xe>/thu-vien/`). Ảnh hiện theo thứ tự tên file (`01.jpg`, `02.jpg`, ...). Phần chữ trong tên file (bỏ số thứ tự đầu) được dùng làm mô tả ảnh.
+2. Chạy `python tools/tao-thu-vien.py` (đổi ảnh thành WebP nhẹ và ghi `data/thu-vien.js`).
+3. Mở `index.html` kiểm tra, rồi commit và push. Ảnh gốc không đưa lên repo, chỉ bản `web/`.
+
+Tên xe: `takashi-pro`, `takashi-crownd`, `takashi-vibera`, `takashi-mono-pro`, `takashi-mono-plus`, `takashi-x2-plus`, `takashi-s8`, `takashi-money`, `takashi-sora`, `kaiser-w2`, `kaiser-m2`.
+
 ## Còn chờ chủ cửa hàng
 
 - [ ] **Giá Vibera bản dùng pin:** đang tạm ẩn vì chưa có giá rõ ràng. Có giá thì nút đổi giá tự hiện, như Takashi Pro.

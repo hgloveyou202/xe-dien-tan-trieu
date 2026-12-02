@@ -21,3 +21,6 @@ assets/xe-50cc/*/*.*
 assets/xe-50cc/*/tach-nen/*.*
 assets/*/*/src/
 assets/*/*/tinh-nang/*.*
+
+# Thư viện ảnh: ảnh gốc chỉ giữ trên máy, trang dùng bản web/ do tools/tao-thu-vien.py tạo
+assets/*/*/thu-vien/*.*

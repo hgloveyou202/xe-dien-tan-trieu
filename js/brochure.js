@@ -8,6 +8,7 @@
   D.gallery ||= []; D.features ||= []; D.highlights ||= []; D.specs ||= []; D.colors ||= []; D.documents ||= [];
   D.hero ||= D.colors[0]?.image || D.gallery[0]?.src;
   const PLACEHOLDER = "assets/e-bike/placeholder.svg";
+  const GAL = window.GALLERY?.[SLUG] || []; // danh sách ảnh do tools/tao-thu-vien.py tạo
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -153,6 +154,19 @@
         <p class="color-name" aria-live="polite">${esc(D.colors[0]?.name)}</p>
       </div>` },
 
+    { id: "thu-vien", title: "Thư viện ảnh", cls: "gallery", when: () => GAL.length, html: () => `
+      <div class="page-inner">
+        <h2 class="page-title" data-rise>Thư viện ảnh</h2>
+        <ul class="gal">
+          ${GAL.map((g, i) => `
+            <li${i < 6 ? " data-rise" : ""}>
+              <button class="gal-item" type="button" data-zoom="${i}" aria-label="Xem ảnh ${i + 1} trên ${GAL.length}">
+                <img src="${esc(g.src)}" alt="${esc(g.alt || `${carName}, ảnh ${i + 1}`)}" width="${g.w}" height="${g.h}" style="aspect-ratio:${g.w}/${g.h}" loading="${i < 4 ? "eager" : "lazy"}" decoding="async">
+              </button>
+            </li>`).join("")}
+        </ul>
+      </div>` },
+
     { id: "lien-he", title: "Liên hệ", cls: "contact", html: () => `
       <div class="page-inner">
         <div>
@@ -296,8 +310,81 @@
     if (toc.classList.contains("open") && !e.target.closest(".toc, .menu-btn")) closeMenu();
   });
 
+  /* ---------- Xem ảnh phóng to ---------- */
+  const lb = { open: false, i: 0, from: null, el: null };
+  const ICON = {
+    x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+    prev: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
+    next: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>',
+  };
+  function ensureLightbox() {
+    if (lb.el) return lb.el;
+    const el = document.createElement("div");
+    el.className = "lightbox"; el.hidden = true; el.dataset.noswipe = "";
+    el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true"); el.setAttribute("aria-label", "Xem ảnh");
+    el.innerHTML = `
+      <button class="lb-btn lb-close" type="button" aria-label="Đóng">${ICON.x}</button>
+      <button class="lb-btn lb-prev" type="button" aria-label="Ảnh trước">${ICON.prev}</button>
+      <img class="lb-img" alt="">
+      <button class="lb-btn lb-next" type="button" aria-label="Ảnh sau">${ICON.next}</button>
+      <span class="lb-count" aria-live="polite"></span>`;
+    document.body.append(el);
+    el.addEventListener("click", (e) => {
+      if (e.target.closest(".lb-close") || e.target === el) closeLightbox();
+      else if (e.target.closest(".lb-prev")) showLightbox(lb.i - 1, -1);
+      else if (e.target.closest(".lb-next")) showLightbox(lb.i + 1, 1);
+    });
+    let sx = null;
+    el.addEventListener("touchstart", (e) => { sx = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+    el.addEventListener("touchend", (e) => {
+      if (sx === null) return;
+      const dx = e.changedTouches[0].clientX - sx; sx = null;
+      if (Math.abs(dx) > 50) showLightbox(lb.i + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+    }, { passive: true });
+    return (lb.el = el);
+  }
+  function showLightbox(i, dir = 0) {
+    const n = GAL.length, el = ensureLightbox(), img = $(".lb-img", el);
+    lb.i = (i + n) % n;
+    img.src = GAL[lb.i].src;
+    img.alt = GAL[lb.i].alt || `${carName}, ảnh ${lb.i + 1}`;
+    $(".lb-count", el).textContent = `${lb.i + 1} / ${n}`;
+    $$(".lb-prev, .lb-next", el).forEach((b) => (b.hidden = n < 2));
+    if (dir && !reduceMotion.matches) img.animate([{ opacity: 0, transform: `translateX(${dir * 28}px)` }, { opacity: 1, transform: "none" }], { duration: 260, easing: "cubic-bezier(.2,.8,.2,1)" });
+    for (const k of [lb.i + 1, lb.i - 1]) new Image().src = GAL[(k + n) % n].src; // nạp sẵn ảnh kế bên
+  }
+  function openLightbox(i, from) {
+    const el = ensureLightbox();
+    lb.open = true; lb.from = from || null;
+    el.hidden = false;
+    showLightbox(i);
+    for (const s of [".bar", ".stage", ".pager"]) { const n = $(s); if (n) n.inert = true; }
+    requestAnimationFrame(() => el.classList.add("show"));
+    $(".lb-close", el).focus();
+  }
+  function closeLightbox() {
+    const el = lb.el; if (!el) return;
+    lb.open = false; el.classList.remove("show"); el.hidden = true;
+    for (const s of [".bar", ".stage", ".pager"]) { const n = $(s); if (n) n.inert = false; }
+    // pages[cur] có thể đã bị inert khi chuyển trang; khôi phục đúng trang đang xem
+    pages.forEach((p, k) => (p.inert = k !== cur));
+    lb.from?.focus({ preventScroll: true });
+  }
+  function lightboxKey(e) {
+    if (e.key === "Escape") { e.preventDefault(); closeLightbox(); }
+    else if (e.key === "ArrowRight") { e.preventDefault(); showLightbox(lb.i + 1, 1); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); showLightbox(lb.i - 1, -1); }
+    else if (e.key === "Tab") { // giữ tiêu điểm trong hộp thoại
+      const btns = $$(".lb-btn:not([hidden])", lb.el), first = btns[0], last = btns[btns.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+
   /* ---------- Inputs ---------- */
   document.addEventListener("click", (e) => {
+    const zoom = e.target.closest("[data-zoom]");
+    if (zoom) return openLightbox(Number(zoom.dataset.zoom), zoom);
     const goBtn = e.target.closest("[data-go]");
     if (goBtn) return go(goBtn.dataset.go);
     const step = e.target.closest("[data-step]");
@@ -345,6 +432,7 @@
 
   document.addEventListener("keydown", (e) => {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
+    if (lb.open) return lightboxKey(e);
     if (e.target.closest("input, textarea, select")) return;
     const k = e.key;
     if (k === "Escape") return closeMenu();
@@ -360,6 +448,7 @@
   // Cuộn chuột: cuộn hết nội dung trang trước, rồi mới lật trang
   let wheelLock = 0, wheelAcc = 0, lastWheel = 0;
   addEventListener("wheel", (e) => {
+    if (lb.open) return;
     const now = performance.now();
     const page = pages[cur];
     const dy = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
@@ -381,7 +470,7 @@
   // Vuốt trên điện thoại
   let touch = null;
   addEventListener("touchstart", (e) => {
-    if (e.touches.length !== 1) return (touch = null);
+    if (lb.open || e.touches.length !== 1) return (touch = null);
     const page = pages[cur];
     touch = {
       x: e.touches[0].clientX, y: e.touches[0].clientY,
@@ -418,7 +507,7 @@
   // Trang quá dài (vd. thông số trên điện thoại) chỉ thu nhỏ tới mức còn dễ đọc, phần dư cuộn ngầm.
   function fitPage(page) {
     const inner = $(".page-inner", page);
-    if (!inner || page.hidden) return;
+    if (!inner || page.hidden || page.classList.contains("gallery")) return;
     inner.style.zoom = "";
     if (page.classList.contains("cover")) fitName();
     const cs = getComputedStyle(page);

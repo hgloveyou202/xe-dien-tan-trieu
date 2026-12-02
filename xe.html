@@ -47,7 +47,7 @@
     // Chỉ nạp file dữ liệu của xe có trong danh sách cửa hàng
     const slug = new URLSearchParams(location.search).get("xe");
     if (!STORE.models.includes(slug)) location.replace("index.html");
-    else loadScripts(["data/xe/" + slug + ".js", "js/brochure.js"]);
+    else loadScripts(["data/xe/" + slug + ".js", "data/thu-vien.js", "js/brochure.js"]);
   </script>
 </body>
 </html>
