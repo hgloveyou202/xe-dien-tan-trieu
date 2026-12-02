@@ -13,8 +13,8 @@ window.STORE = {
   contact: {
     title: "Liên hệ",
     text: "Gọi hotline hoặc liên hệ qua Zalo để được tư vấn và báo giá",
-    phones: ["0368.153.535", "0383.276.596"], // Hotline / Zalo
-    zalo: "0368153535",                        // số mở khi bấm nút Zalo
+    phones: ["0383.276.596", "0368.153.535"], // Hotline / Zalo; số đầu tiên hiện nổi bật (số online nhiều hơn)
+    zalo: "0383276596",                        // số mở khi bấm nút Nhắn Zalo
     address: "18 Trục đường 16, KP. Phú Trạch, phường Tân Triều, Tp. Đồng Nai",
     addressNote: "Cổng sau Cty Cheng Shin",
     map: "https://maps.app.goo.gl/qDAG4WuJ8EoFNWG99",

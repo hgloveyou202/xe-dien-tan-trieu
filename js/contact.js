@@ -7,7 +7,7 @@ window.renderContact = (c, esc) => {
 
   const actions = `
     <div class="actions" data-rise>
-      ${phones.map((p, i) => `<a class="btn${i ? " ghost" : ""}" href="${tel(p)}">${phoneIcon}Gọi ${esc(p)}</a>`).join("")}
+      ${phones.map((p, i) => `<a class="btn${i ? " ghost" : ""}" href="${tel(p)}">${phoneIcon}Hotline/Zalo ${esc(p)}</a>`).join("")}
       ${c.zalo ? `<a class="btn ghost" href="https://zalo.me/${esc(c.zalo.replace(/\D/g, ""))}" target="_blank" rel="noopener">Nhắn Zalo</a>` : ""}
     </div>`;
 
