@@ -7,8 +7,8 @@ window.STORE = {
   name: "Xe Điện Tân Triều",
   logo: "assets/brand/logo-avatar.webp",
   subtitle: "Đại lý xe điện DVMOTOR chính hãng",
-  title: "Choose Your Style~",
-  intro: "Xe máy điện, xe đạp điện Takashi và xe máy 50cc Kaiser của DVMOTOR, phân phối chính hãng. Chọn một mẫu xe để xem thiết kế, tính năng, thông số và màu sắc.",
+  title: "Choose Your Vibe",
+  intro: "Xe đạp điện, xe máy điện và xe máy 50cc chính hãng DVMOTOR. Sản xuất và phân phối tại Việt Nam",
   accent: "#D92A32",
   contact: {
     title: "Liên hệ",

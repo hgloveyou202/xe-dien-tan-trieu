@@ -14,7 +14,7 @@ Cập nhật: 2026-12-02. Ghi tiến trình để làm tiếp lần sau.
 
 1. Bóng đổ ôm cả bánh sau.
 2. Ảnh tách nền cắt sát đáy và bóng theo đúng bề rộng xe, sửa dứt điểm chuyện xe lơ lửng.
-3. Tiêu đề trang chủ đổi thành "Choose Your Style~".
+3. Tiêu đề trang chủ: "Choose Your Vibe" (trước đó là "Choose Your Style~").
 4. Giao diện khoá cố định, tông đỏ pastel và trắng (nền `#F4B4B4`, thẻ trắng, nhấn đỏ tươi `#D92A32`, chữ đỏ đậm `#4A0D10`).
 5. Ô xe ở trang chủ dùng banner trên trang danh mục của DVMOTOR (`*-the.*`, 2000×1200).
 6. Cập nhật giá và thông số (xem bảng dưới): giá X2 Plus, W2, M2; Crownd 1000W, dùng 5 bình.
