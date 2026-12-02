@@ -5,7 +5,7 @@
   const PLACEHOLDER = "assets/e-bike/placeholder.svg";
 
   document.documentElement.style.setProperty("--accent", S.accent || "#2747C8");
-  document.title = `${S.title} | ${S.name}`;
+  document.title = S.name; // tab trình duyệt chỉ ghi tên cửa hàng
   // Thanh nổi: logo, tên cửa hàng và liên hệ nhanh
   const c = S.contact || {};
   const phone = (c.phones || [])[0];
