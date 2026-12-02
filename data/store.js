@@ -11,8 +11,8 @@ window.STORE = {
   intro: "Xe máy điện, xe đạp điện Takashi và xe máy 50cc Kaiser của DVMOTOR, phân phối chính hãng. Chọn một mẫu xe để xem thiết kế, tính năng, thông số và màu sắc.",
   accent: "#D92A32",
   contact: {
-    title: "Đến xem xe tận nơi",
-    text: "Gọi hoặc nhắn Zalo để hỏi màu còn hàng và đặt lịch chạy thử.",
+    title: "Liên hệ",
+    text: "Gọi hotline hoặc liên hệ qua Zalo để được tư vấn và báo giá",
     phones: ["0368.153.535", "0383.276.596"], // Hotline / Zalo
     zalo: "0368153535",                        // số mở khi bấm nút Zalo
     address: "18 Trục đường 16, KP. Phú Trạch, phường Tân Triều, Tp. Đồng Nai",
