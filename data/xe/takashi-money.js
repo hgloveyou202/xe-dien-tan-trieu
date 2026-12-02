@@ -130,6 +130,51 @@
       "name": "Xám",
       "hex": "#6B6B6B",
       "image": "assets/e-bike/takashi-money/tach-nen/web/takashi-money-xam.webp"
+    },
+    {
+      "name": "Xám khói",
+      "hex": "#7D7B7E",
+      "image": "assets/e-bike/takashi-money/web/takashi-money-xam-khoi.webp"
+    },
+    {
+      "name": "Xám xi măng",
+      "hex": "#AEBAC7",
+      "image": "assets/e-bike/takashi-money/web/takashi-money-xam-xi-mang.webp"
+    },
+    {
+      "name": "Nâu titan",
+      "hex": "#B79E88",
+      "image": "assets/e-bike/takashi-money/web/takashi-money-nau-titan.webp"
+    },
+    {
+      "name": "Đen mờ",
+      "hex": "#2B2C2F",
+      "image": "assets/e-bike/takashi-money/web/takashi-money-den-mo.webp"
+    },
+    {
+      "name": "Đen đồng",
+      "hex": "#2C2C36",
+      "image": "assets/e-bike/takashi-money/web/takashi-money-den-dong.webp"
+    },
+    {
+      "name": "Trà sữa cam",
+      "hex": "#E3CDB8",
+      "image": "assets/e-bike/takashi-money/web/takashi-money-tra-sua-cam.webp"
+    },
+    {
+      "name": "Trắng hồng",
+      "hex": "#F1E2E7",
+      "image": "assets/e-bike/takashi-money/web/takashi-money-trang-hong.webp"
+    },
+    {
+      "name": "Trắng đen",
+      "hex": "#F2F2F2",
+      "image": "assets/e-bike/takashi-money/web/takashi-money-trang-den.webp"
+    },
+    {
+      "name": "Đỏ cherry",
+      "hex": "#A4182F",
+      "image": "assets/e-bike/takashi-money/web/takashi-money-do-cherry.webp"
     }
   ]
 };

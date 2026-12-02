@@ -62,9 +62,9 @@ Cập nhật: 2026-12-02. Ghi tiến trình để làm tiếp lần sau.
 | Vibera | 6 (4 màu mới dạng đóng khung) | 4/4 | 12, chờ chọn số | Thiếu ảnh nền trắng của 4 màu mới (Xám, Trắng, Xám xi măng SH, Đỏ đun) |
 | Mono Pro | 10 (đều tách nền) | 4/4 | chưa có | Thiếu thư viện |
 | Mono Plus | 1 (kem cam) | 5/6 | chưa có | Hãng chỉ có 1 màu; thiếu ảnh các màu khác và thư viện |
-| X2 Plus | 1 (xám mờ) | 3/3 | 44 | Ảnh trong thư viện cho thấy 12 màu (có tên màu), chưa thêm vào trang Màu sắc |
-| S8 | 5 | 3/3 | 8 | Ảnh trong thư viện cho thấy 8 màu (thêm Xám tinh vân, Xanh movi, Xanh tím, Đen mờ tem đỏ, Đen tem bạc), chưa thêm vào trang Màu sắc |
-| Money | 1 (xám) | không có ảnh | 19 | Ảnh thư viện cho thấy 10 màu, chưa thêm vào Màu sắc. Ảnh số 3, 14, 19 có chữ CHRISTIAN DIOR trên thân xe (cần chủ cửa hàng cân nhắc) |
+| X2 Plus | 12 (11 màu mới đóng khung, lấy từ ảnh thư viện) | 3/3 | 44 | Thiếu ảnh nền trắng của 11 màu mới |
+| S8 | 8 (3 màu mới đóng khung: Xanh movi, Đen mờ tem đỏ, Xám tinh vân) | 3/3 | 8 | Ảnh thư viện có thêm Xanh tím, Đen tem đỏ, Đen tem bạc; chưa thêm vì có vẻ trùng với 5 màu cũ, cần chủ cửa hàng xác nhận tên chính thức |
+| Money | 10 (9 màu mới đóng khung, lấy từ ảnh thư viện) | không có ảnh | 19 | Thiếu ảnh tính năng và ảnh nền trắng của các màu mới. Ảnh số 3, 14, 19 có chữ CHRISTIAN DIOR trên thân xe (chủ cửa hàng đã đồng ý giữ) |
 | Sora | 8 (6 màu mới dạng đóng khung) | 4/4 | chưa có | Thiếu ảnh nền trắng của 6 màu mới và thư viện |
 | Kaiser W2 | 6 | 3/3 | chưa có | Thiếu thư viện; các màu Đỏ cờ, Cam, Đen mờ, Xanh tím bóng hãng chưa có ảnh W2 thật |
 | Kaiser M2 | 1 (đỏ đen) | không có | chưa có | Hãng chỉ có 1 ảnh màu; mô tả và tính năng trống |

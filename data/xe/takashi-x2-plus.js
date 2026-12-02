@@ -118,6 +118,61 @@
       "name": "Xám mờ",
       "hex": "#A9A9A6",
       "image": "assets/e-bike/takashi-x2-plus/tach-nen/web/takashi-x2-plus-xam.webp"
+    },
+    {
+      "name": "Nâu titan",
+      "hex": "#B79F82",
+      "image": "assets/e-bike/takashi-x2-plus/web/takashi-x2-plus-nau-titan.webp"
+    },
+    {
+      "name": "Xám bóng",
+      "hex": "#8F8E8A",
+      "image": "assets/e-bike/takashi-x2-plus/web/takashi-x2-plus-xam-bong.webp"
+    },
+    {
+      "name": "Đen mờ",
+      "hex": "#26272A",
+      "image": "assets/e-bike/takashi-x2-plus/web/takashi-x2-plus-den-mo.webp"
+    },
+    {
+      "name": "Xám khói",
+      "hex": "#6F6C69",
+      "image": "assets/e-bike/takashi-x2-plus/web/takashi-x2-plus-xam-khoi.webp"
+    },
+    {
+      "name": "Đen đồng",
+      "hex": "#3A2F25",
+      "image": "assets/e-bike/takashi-x2-plus/web/takashi-x2-plus-den-dong.webp"
+    },
+    {
+      "name": "Xám xi măng",
+      "hex": "#A9B8C6",
+      "image": "assets/e-bike/takashi-x2-plus/web/takashi-x2-plus-xam-xi-mang.webp"
+    },
+    {
+      "name": "Trà sữa cam",
+      "hex": "#D9B99B",
+      "image": "assets/e-bike/takashi-x2-plus/web/takashi-x2-plus-tra-sua-cam.webp"
+    },
+    {
+      "name": "Hồng phấn",
+      "hex": "#F0B9C8",
+      "image": "assets/e-bike/takashi-x2-plus/web/takashi-x2-plus-hong-phan.webp"
+    },
+    {
+      "name": "Trắng đen",
+      "hex": "#F2F2F2",
+      "image": "assets/e-bike/takashi-x2-plus/web/takashi-x2-plus-trang-den.webp"
+    },
+    {
+      "name": "Trắng cam",
+      "hex": "#F2F2F0",
+      "image": "assets/e-bike/takashi-x2-plus/web/takashi-x2-plus-trang-cam.webp"
+    },
+    {
+      "name": "Trắng hồng",
+      "hex": "#F4E4EA",
+      "image": "assets/e-bike/takashi-x2-plus/web/takashi-x2-plus-trang-hong.webp"
     }
   ]
 };
