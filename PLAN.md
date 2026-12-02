@@ -65,7 +65,7 @@ Cập nhật: 2026-12-02. Ghi tiến trình để làm tiếp lần sau.
 | X2 Plus | 12 (11 màu mới đóng khung, lấy từ ảnh thư viện) | 3/3 | 44 | Thiếu ảnh nền trắng của 11 màu mới |
 | S8 | 11 (6 màu mới đóng khung từ ảnh thư viện) | 3/3 | 8 | Màu cũ và màu mới có thể trùng nhau về hình; chủ cửa hàng chọn giữ tất cả để khách có nhiều lựa chọn xem. Chưa có tên chính thức để đổi tên các màu cũ |
 | Money | 11 (10 màu mới đóng khung, lấy từ ảnh thư viện) | không có ảnh | 19 | Xám và Xám mờ là hai màu khác nhau (Xám mờ nhạt hơn). Thiếu ảnh tính năng và ảnh nền trắng của các màu mới. Ảnh số 3, 14, 19 có chữ CHRISTIAN DIOR trên thân xe (chủ cửa hàng đã đồng ý giữ) |
-| Sora | 8 (6 màu mới dạng đóng khung) | 4/4 | chưa có | Thiếu ảnh nền trắng của 6 màu mới và thư viện |
+| Sora | 8 (6 màu mới dạng đóng khung) | 4/4 | 7 poster quảng cáo (6 ảnh chỉ 640px, 1 ảnh 2048px) | Thiếu ảnh nền trắng của 6 màu mới; thư viện mới chỉ có poster, thiếu ảnh chụp xe thật và ảnh nét hơn |
 | Kaiser W2 | 6 | 3/3 | chưa có | Thiếu thư viện; các màu Đỏ cờ, Cam, Đen mờ, Xanh tím bóng hãng chưa có ảnh W2 thật |
 | Kaiser M2 | 1 (đỏ đen) | không có | chưa có | Hãng chỉ có 1 ảnh màu; mô tả và tính năng trống |
 

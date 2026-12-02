@@ -661,6 +661,57 @@ window.GALLERY = {
       "alt": "S8 màu xám tinh vân"
     }
   ],
+  "takashi-sora": [
+    {
+      "src": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-01.webp",
+      "full": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-01-lon.webp",
+      "w": 640,
+      "h": 640,
+      "alt": "Poster Sora bật mood năng động chuẩn gu Gen Z"
+    },
+    {
+      "src": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-02.webp",
+      "full": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-02-lon.webp",
+      "w": 640,
+      "h": 640,
+      "alt": "Poster Sora chọn cá tính đậm phong cách"
+    },
+    {
+      "src": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-03.webp",
+      "full": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-03-lon.webp",
+      "w": 640,
+      "h": 640,
+      "alt": "Poster Sora thiết kế nhỏ gọn và thẻ từ NFC"
+    },
+    {
+      "src": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-04.webp",
+      "full": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-04-lon.webp",
+      "w": 640,
+      "h": 640,
+      "alt": "Poster Sora nhựa ABS chống xước đậm"
+    },
+    {
+      "src": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-05.webp",
+      "full": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-05-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Poster Sora thiết kế nhỏ gọn di chuyển tối đa 74km"
+    },
+    {
+      "src": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-06.webp",
+      "full": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-06-lon.webp",
+      "w": 640,
+      "h": 640,
+      "alt": "Poster Sora cùng người mẫu"
+    },
+    {
+      "src": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-07.webp",
+      "full": "assets/e-bike/takashi-sora/thu-vien/web/takashi-sora-tv-07-lon.webp",
+      "w": 640,
+      "h": 640,
+      "alt": "Poster Sora cho học sinh"
+    }
+  ],
   "takashi-vibera": [
     {
       "src": "assets/e-bike/takashi-vibera/thu-vien/web/takashi-vibera-tv-01.webp",
