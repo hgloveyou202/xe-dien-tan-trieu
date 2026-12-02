@@ -140,6 +140,11 @@
       "name": "Xanh petrol",
       "hex": "#3B677F",
       "image": "assets/e-bike/takashi-crownd/tach-nen/web/takashi-crownd-xanh-trang.webp"
+    },
+    {
+      "name": "Bạc",
+      "hex": "#BFC3C7",
+      "image": "assets/e-bike/takashi-crownd/tach-nen/web/takashi-crownd-bac.webp"
     }
   ]
 };

@@ -162,6 +162,26 @@
       "name": "Xám bạc",
       "hex": "#8E9198",
       "image": "assets/e-bike/takashi-pro/tach-nen/web/takashi-pro-xam-bac.webp"
+    },
+    {
+      "name": "Đen bóng",
+      "hex": "#1B1B1D",
+      "image": "assets/e-bike/takashi-pro/tach-nen/web/takashi-pro-den-bong.webp"
+    },
+    {
+      "name": "Đen mờ",
+      "hex": "#3A3B3E",
+      "image": "assets/e-bike/takashi-pro/tach-nen/web/takashi-pro-den-mo.webp"
+    },
+    {
+      "name": "Đỏ đun",
+      "hex": "#B3222C",
+      "image": "assets/e-bike/takashi-pro/tach-nen/web/takashi-pro-do-dun.webp"
+    },
+    {
+      "name": "Trắng bóng",
+      "hex": "#F4F4F2",
+      "image": "assets/e-bike/takashi-pro/tach-nen/web/takashi-pro-trang-bong.webp"
     }
   ]
 };

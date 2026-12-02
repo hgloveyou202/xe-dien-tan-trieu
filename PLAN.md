@@ -53,6 +53,24 @@ Cập nhật: 2026-12-02. Ghi tiến trình để làm tiếp lần sau.
 - **Liên hệ:** hotline 0368.153.535 và 0383.276.596, Zalo, Google Maps. Không có email.
 - **Favicon:** lấy từ logo cửa hàng.
 
+## Tình trạng bộ ảnh theo xe (2026-12-02)
+
+| Xe | Màu trên web | Ảnh tính năng | Thư viện | Còn thiếu / ghi chú |
+|---|---|---|---|---|
+| Pro | 6 (đều tách nền) | 4/4 | 27, chờ chọn số | Đủ bộ |
+| Crownd | 2 (xanh petrol, bạc) | không có | chưa có | Hãng không có ảnh nền trắng cho màu xám; ảnh xám đen và xám nhạt là ảnh ghép 2 xe chồng nhau (không tách được). Thiếu ảnh tính năng và thư viện |
+| Vibera | 6 (4 màu mới dạng đóng khung) | 4/4 | 12, chờ chọn số | Thiếu ảnh nền trắng của 4 màu mới (Xám, Trắng, Xám xi măng SH, Đỏ đun) |
+| Mono Pro | 10 (đều tách nền) | 4/4 | chưa có | Thiếu thư viện |
+| Mono Plus | 1 (kem cam) | 5/6 | chưa có | Hãng chỉ có 1 màu; thiếu ảnh các màu khác và thư viện |
+| X2 Plus | 1 (xám mờ) | 3/3 | 44 | Ảnh trong thư viện cho thấy 12 màu (có tên màu), chưa thêm vào trang Màu sắc |
+| S8 | 5 | 3/3 | 8 | Ảnh trong thư viện cho thấy 8 màu (thêm Xám tinh vân, Xanh movi, Xanh tím, Đen mờ tem đỏ, Đen tem bạc), chưa thêm vào trang Màu sắc |
+| Money | 1 (xám) | không có ảnh | 19 | Ảnh thư viện cho thấy 10 màu, chưa thêm vào Màu sắc. Ảnh số 3, 14, 19 có chữ CHRISTIAN DIOR trên thân xe (cần chủ cửa hàng cân nhắc) |
+| Sora | 8 (6 màu mới dạng đóng khung) | 4/4 | chưa có | Thiếu ảnh nền trắng của 6 màu mới và thư viện |
+| Kaiser W2 | 6 | 3/3 | chưa có | Thiếu thư viện; các màu Đỏ cờ, Cam, Đen mờ, Xanh tím bóng hãng chưa có ảnh W2 thật |
+| Kaiser M2 | 1 (đỏ đen) | không có | chưa có | Hãng chỉ có 1 ảnh màu; mô tả và tính năng trống |
+
+Ảnh Money "Đen vàng" (web hãng) chưa dùng vì có thể là Money Pro. Giữ nguyên logo DV MOTOR của hãng trên ảnh (chủ cửa hàng yêu cầu, không xoá).
+
 ## Thư viện ảnh (đã làm xong phần code, chờ ảnh)
 
 Mỗi xe có thêm trang "Thư viện ảnh": 2 cột, bấm vào ảnh để xem phóng to (mũi tên, vuốt, phím Esc). Xe nào chưa có ảnh thì trang tự ẩn.

@@ -164,6 +164,26 @@
       "name": "Xám mờ đen",
       "hex": "#6C707C",
       "image": "assets/e-bike/takashi-vibera/tach-nen/web/takashi-vibera-gallery-3.webp"
+    },
+    {
+      "name": "Xám",
+      "hex": "#A9ABAF",
+      "image": "assets/e-bike/takashi-vibera/web/takashi-vibera-xam.webp"
+    },
+    {
+      "name": "Trắng",
+      "hex": "#F2F2F2",
+      "image": "assets/e-bike/takashi-vibera/web/takashi-vibera-trang.webp"
+    },
+    {
+      "name": "Xám xi măng SH",
+      "hex": "#BFC4C7",
+      "image": "assets/e-bike/takashi-vibera/web/takashi-vibera-xam-xi-mang-sh.webp"
+    },
+    {
+      "name": "Đỏ đun",
+      "hex": "#B21E2E",
+      "image": "assets/e-bike/takashi-vibera/web/takashi-vibera-do-dun.webp"
     }
   ]
 };

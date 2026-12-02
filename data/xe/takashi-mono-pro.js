@@ -173,6 +173,41 @@
       "name": "Trắng hồng",
       "hex": "#F3EEEF",
       "image": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-gallery-8.webp"
+    },
+    {
+      "name": "Đen mờ",
+      "hex": "#38393C",
+      "image": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-den-mo.webp"
+    },
+    {
+      "name": "Đỏ cherry",
+      "hex": "#A81D2E",
+      "image": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-do-cherry.webp"
+    },
+    {
+      "name": "Nâu titan",
+      "hex": "#B89A86",
+      "image": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-nau-titan.webp"
+    },
+    {
+      "name": "Trắng đen",
+      "hex": "#F2F2F2",
+      "image": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-trang-den.webp"
+    },
+    {
+      "name": "Xám khói",
+      "hex": "#8A8A8C",
+      "image": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-xam-khoi.webp"
+    },
+    {
+      "name": "Xám mờ đen",
+      "hex": "#5A5B5E",
+      "image": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-xam-mo-den.webp"
+    },
+    {
+      "name": "Xám xi măng",
+      "hex": "#AFC0CB",
+      "image": "assets/e-bike/takashi-mono-pro/tach-nen/web/takashi-mono-pro-xam-xi-mang.webp"
     }
   ]
 };

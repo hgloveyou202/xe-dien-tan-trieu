@@ -156,6 +156,36 @@
       "name": "Nâu titan",
       "hex": "#b6a294",
       "image": "assets/e-bike/takashi-sora/web/takashi-sora-nau-titan.webp"
+    },
+    {
+      "name": "Đen mờ",
+      "hex": "#1A1A1A",
+      "image": "assets/e-bike/takashi-sora/web/takashi-sora-den-mo.webp"
+    },
+    {
+      "name": "Đen đồng",
+      "hex": "#A89478",
+      "image": "assets/e-bike/takashi-sora/web/takashi-sora-den-dong.webp"
+    },
+    {
+      "name": "Đỏ đun",
+      "hex": "#B11F2C",
+      "image": "assets/e-bike/takashi-sora/web/takashi-sora-do-dun.webp"
+    },
+    {
+      "name": "Trắng đen",
+      "hex": "#F1F1F1",
+      "image": "assets/e-bike/takashi-sora/web/takashi-sora-trang-den.webp"
+    },
+    {
+      "name": "Trắng hồng",
+      "hex": "#F0C6D2",
+      "image": "assets/e-bike/takashi-sora/web/takashi-sora-trang-hong.webp"
+    },
+    {
+      "name": "Xám xi măng",
+      "hex": "#B9C0CB",
+      "image": "assets/e-bike/takashi-sora/web/takashi-sora-xam-xi-mang.webp"
     }
   ]
 };
