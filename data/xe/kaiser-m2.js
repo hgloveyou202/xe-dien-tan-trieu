@@ -2,8 +2,13 @@
 (window.XE ||= {})["kaiser-m2"] = {
   "brand": "Kaiser",
   "model": "M2",
-  "prices": [],
-  "price": "Giá: liên hệ cửa hàng",
+  "prices": [
+    {
+      "value": "15.500.000 VND",
+      "note": ""
+    }
+  ],
+  "price": "",
   "summary": "Xe số 50cc, động cơ VDV139FMBSB, tiêu thụ 1,424 lít/100 km.",
   "tagline": "Xe số 50cc, động cơ VDV139FMBSB, tiêu thụ 1,424 lít/100 km.",
   "source": "https://dvmotor.com.vn/san-pham/kaziser-m2/",

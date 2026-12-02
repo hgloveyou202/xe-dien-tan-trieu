@@ -5,12 +5,12 @@
   "prices": [
     {
       "value": "17.500.000 VND",
-      "note": "Bao gồm 4 bình 12V 20Ah (48V 20Ah)"
+      "note": "Bao gồm 5 bình 12V 20Ah (60V 20Ah)"
     }
   ],
   "price": "",
-  "summary": "Xe điện cao cấp, đèn LED thiết kế riêng, giảm xóc chuẩn xe máy xăng.",
-  "tagline": "Xe điện cao cấp, đèn LED thiết kế riêng, giảm xóc chuẩn xe máy xăng.",
+  "summary": "Xe điện cao cấp 1000W, đèn LED thiết kế riêng, giảm xóc chuẩn xe máy xăng.",
+  "tagline": "Xe điện cao cấp 1000W, đèn LED thiết kế riêng, giảm xóc chuẩn xe máy xăng.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-crownd/",
   "hero": "assets/e-bike/takashi-crownd/tach-nen/web/takashi-crownd-xanh-trang.webp",
   "cover": "assets/e-bike/takashi-crownd/web/takashi-crownd-the.webp",
@@ -48,7 +48,7 @@
     {
       "icon": "bolt",
       "title": "Động cơ",
-      "text": "Động cơ 1500W, đi tối đa 70km cho mỗi lần sạc."
+      "text": "Động cơ điện công suất 1000W."
     },
     {
       "icon": "wheel",
@@ -57,6 +57,12 @@
     }
   ],
   "highlights": [
+    {
+      "value": 1000.0,
+      "decimals": 0,
+      "unit": "W",
+      "label": "Công suất động cơ"
+    },
     {
       "value": 39.79,
       "decimals": 2,
@@ -83,8 +89,12 @@
           "39,79 Wh/km"
         ],
         [
+          "Công suất động cơ",
+          "1000W"
+        ],
+        [
           "Dung tích ắc quy",
-          "48V 20Ah (4 bình 12V 20Ah)"
+          "60V 20Ah (5 bình 12V 20Ah)"
         ]
       ]
     },

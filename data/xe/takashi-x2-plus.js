@@ -2,8 +2,13 @@
 (window.XE ||= {})["takashi-x2-plus"] = {
   "brand": "Takashi",
   "model": "X2 Plus",
-  "prices": [],
-  "price": "Giá: liên hệ cửa hàng",
+  "prices": [
+    {
+      "value": "14.000.000 VND",
+      "note": "Bao gồm 4 bình 12V 20Ah (48V 20Ah)"
+    }
+  ],
+  "price": "",
   "summary": "Xe đạp điện nhỏ gọn, sàn để chân rộng, động cơ 600W.",
   "tagline": "Xe đạp điện nhỏ gọn, sàn để chân rộng, động cơ 600W.",
   "source": "https://dvmotor.com.vn/san-pham/takashi-x2-plus/",

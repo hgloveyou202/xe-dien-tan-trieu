@@ -2,8 +2,13 @@
 (window.XE ||= {})["kaiser-w2"] = {
   "brand": "Kaiser",
   "model": "W2",
-  "prices": [],
-  "price": "Giá: liên hệ cửa hàng",
+  "prices": [
+    {
+      "value": "15.500.000 VND",
+      "note": ""
+    }
+  ],
+  "price": "",
   "summary": "Xe số 50cc, đèn LED, động cơ mạnh mẽ, thiết kế thể thao.",
   "tagline": "Xe số 50cc, đèn LED, động cơ mạnh mẽ, thiết kế thể thao.",
   "source": "https://dvmotor.com.vn/san-pham/kaiser-w2/",
