@@ -58,9 +58,9 @@ Cập nhật: 2026-12-02. Ghi tiến trình để làm tiếp lần sau.
 | Xe | Màu trên web | Ảnh tính năng | Thư viện | Còn thiếu / ghi chú |
 |---|---|---|---|---|
 | Pro | 6 (đều tách nền) | 4/4 | 27, chờ chọn số | Đủ bộ |
-| Crownd | 2 (xanh petrol, bạc) | không có | chưa có | Hãng không có ảnh nền trắng cho màu xám; ảnh xám đen và xám nhạt là ảnh ghép 2 xe chồng nhau (không tách được). Thiếu ảnh tính năng và thư viện |
+| Crownd | 11 (9 màu mới đóng khung từ ảnh thư viện; đổi tên "Xanh petrol" thành "Xanh lục bảo" theo tên trên ảnh) | không có | 20 | Thiếu ảnh tính năng; các màu mới thiếu ảnh nền trắng. Nhãn trên ảnh ghi "Takashi Crown" |
 | Vibera | 6 (4 màu mới dạng đóng khung) | 4/4 | 12, chờ chọn số | Thiếu ảnh nền trắng của 4 màu mới (Xám, Trắng, Xám xi măng SH, Đỏ đun) |
-| Mono Pro | 10 (đều tách nền) | 4/4 | chưa có | Thiếu thư viện |
+| Mono Pro | 10 (đều tách nền) | 4/4 | 19 | Đủ bộ. Ảnh thư viện số 14 là poster dọc "Beyond Every Journey" |
 | Mono Plus | 1 (kem cam) | 5/6 | chưa có | Hãng chỉ có 1 màu; thiếu ảnh các màu khác và thư viện |
 | X2 Plus | 12 (11 màu mới đóng khung, lấy từ ảnh thư viện) | 3/3 | 44 | Thiếu ảnh nền trắng của 11 màu mới |
 | S8 | 11 (6 màu mới đóng khung từ ảnh thư viện) | 3/3 | 8 | Màu cũ và màu mới có thể trùng nhau về hình; chủ cửa hàng chọn giữ tất cả để khách có nhiều lựa chọn xem. Chưa có tên chính thức để đổi tên các màu cũ |

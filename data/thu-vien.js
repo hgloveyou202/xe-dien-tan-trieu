@@ -1,5 +1,147 @@
 // Danh sách ảnh thư viện, tạo tự động bởi tools/tao-thu-vien.py. Đừng sửa tay.
 window.GALLERY = {
+  "takashi-crownd": [
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-01.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-01-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu đen mờ góc 1"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-02.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-02-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu xám xi măng góc 1"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-03.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-03-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu đen mờ góc 2"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-04.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-04-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu xám xi măng góc 2"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-05.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-05-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu trắng góc 1"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-06.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-06-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu trắng góc 2"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-07.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-07-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu xám tinh vân góc 1"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-08.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-08-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu xám tinh vân góc 2"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-09.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-09-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu đen bóng góc 1"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-10.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-10-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu đen bóng góc 2"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-11.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-11-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu đỏ đun góc 1"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-12.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-12-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu đỏ đun góc 2"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-13.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-13-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu xanh lục bảo góc 1"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-14.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-14-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu xanh lục bảo góc 2"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-15.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-15-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu xanh rêu mờ góc 1"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-16.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-16-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu xanh rêu mờ góc 2"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-17.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-17-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu nâu titan góc 1"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-18.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-18-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu nâu titan góc 2"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-19.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-19-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu ghi sần góc 1"
+    },
+    {
+      "src": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-20.webp",
+      "full": "assets/e-bike/takashi-crownd/thu-vien/web/takashi-crownd-tv-20-lon.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Crownd màu ghi sần góc 2"
+    }
+  ],
   "takashi-money": [
     {
       "src": "assets/e-bike/takashi-money/thu-vien/web/takashi-money-tv-01.webp",
@@ -133,6 +275,141 @@ window.GALLERY = {
       "w": 1100,
       "h": 1100,
       "alt": "Hông xe và động cơ sau"
+    }
+  ],
+  "takashi-mono-pro": [
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-01.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-01-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Dàn xe Mono Pro nhiều màu"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-02.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-02-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Hàng xe Mono Pro nhìn từ phía trước"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-03.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-03-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Mono Pro xanh phối cam và nâu titan"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-04.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-04-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Mono Pro màu đỏ"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-05.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-05-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Mono Pro màu xám mờ"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-06.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-06-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Mono Pro màu trắng hồng"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-07.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-07-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Mono Pro màu trắng đen"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-08.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-08-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Mono Pro màu đen đồng"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-09.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-09-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Mono Pro màu xám xi măng"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-10.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-10-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Mono Pro màu nâu titan"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-11.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-11-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Mono Pro màu xám khói"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-12.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-12-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Mono Pro màu đen mờ"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-13.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-13-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Mono Pro màu xanh matcha cam"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-14.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-14-lon.webp",
+      "w": 1080,
+      "h": 1920,
+      "alt": "Poster Mono Pro Beyond Every Journey"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-15.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-15-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Đèn trước và mặt nạ"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-16.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-16-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Hông xe và logo Mono"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-17.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-17-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Đèn hậu và đuôi xe"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-18.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-18-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Bánh trước"
+    },
+    {
+      "src": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-19.webp",
+      "full": "assets/e-bike/takashi-mono-pro/thu-vien/web/takashi-mono-pro-tv-19-lon.webp",
+      "w": 1100,
+      "h": 1100,
+      "alt": "Cụm công tắc tay lái"
     }
   ],
   "takashi-pro": [
