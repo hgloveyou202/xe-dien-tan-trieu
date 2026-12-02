@@ -5,12 +5,12 @@ Cập nhật: 2026-12-02. Ghi tiến trình để làm tiếp lần sau.
 ## Link
 
 - Netlify: https://xedientantrieu.netlify.app
-- GitHub Pages: https://hgloveyou202.github.io/xe-dien-tan-trieu/
-- Repo: https://github.com/hgloveyou202/xe-dien-tan-trieu (công khai, nhánh `main`; mỗi lần push cả hai trang tự cập nhật)
+- GitHub Pages: **đang tắt** (2026-12-02, chủ cửa hàng chỉ dùng Netlify cho gọn). Bật lại: `gh api -X POST repos/hgloveyou202/xe-dien-tan-trieu/pages -f "source[branch]=main" -f "source[path]=/"`, link sẽ là https://hgloveyou202.github.io/xe-dien-tan-trieu/
+- Repo: https://github.com/hgloveyou202/xe-dien-tan-trieu (công khai, nhánh `main`; mỗi lần push Netlify tự cập nhật)
 
 ## Trạng thái hiện tại
 
-**Trên máy có các commit CHƯA PUSH** (chạy `git status -sb` để xem số commit). Các thay đổi chưa lên mạng:
+**Đã push lên Netlify** (bản 9b0f587). Các thay đổi trước đây (liệt kê để tham khảo):
 
 1. Bóng đổ ôm cả bánh sau.
 2. Ảnh tách nền cắt sát đáy và bóng theo đúng bề rộng xe, sửa dứt điểm chuyện xe lơ lửng.
