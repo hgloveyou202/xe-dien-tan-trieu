@@ -96,6 +96,13 @@ Tên xe: `takashi-pro`, `takashi-crownd`, `takashi-vibera`, `takashi-mono-pro`, 
 - [ ] **Ảnh khác của Money (tuỳ chọn):** chủ cửa hàng định tự tìm và gửi nguồn.
 - [ ] **Huy hiệu "Powered by Netlify":** gói miễn phí không ẩn được. Có thể gửi khách link GitHub Pages, nâng gói, hoặc chuyển sang Cloudflare Pages.
 
+## Bản xem trước link khi gửi chat (Zalo, Messenger)
+
+- App chat không chạy JavaScript, chỉ đọc chữ tĩnh ở đầu `index.html` và `xe.html` (thẻ `<title>`, `description`, `og:*`). Đổi `intro` trong `data/store.js` thì phải đổi cả `description` và `og:description` ở hai file này.
+- Ảnh chia sẻ: `assets/brand/share.jpg` (1200×630).
+- App chat lưu bản xem trước cũ khá lâu. Muốn thấy bản mới ngay, gửi link kèm đuôi lạ, ví dụ `https://xedientantrieu.netlify.app/?v=2`.
+- Link brochure từng xe (`xe.html?xe=...`) hiện dùng chung bản xem trước của cửa hàng. Muốn mỗi xe có ảnh và tên riêng khi chia sẻ thì cần tạo trang tĩnh riêng cho từng xe.
+
 ## Cấu trúc và cách cập nhật
 
 - `data/store.js`: tên cửa hàng, liên hệ, các khu và thứ tự xe.
